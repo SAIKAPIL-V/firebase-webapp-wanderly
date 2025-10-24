@@ -11,11 +11,16 @@ export default function SearchPage({
 }) {
 
   const filteredListings = listings.filter((listing: Listing) => {
-    const country = searchParams.country as string | undefined;
+    const location = searchParams.location as string | undefined;
     const type = searchParams.type as string | undefined;
     const price = searchParams.price ? Number(searchParams.price) : undefined;
     const rating = searchParams.rating ? Number(searchParams.rating) : undefined;
+    const country = searchParams.country as string | undefined;
 
+    if (location && !listing.location.toLowerCase().includes(location.toLowerCase())) {
+        return false;
+    }
+    
     if (country && listing.location.split(', ')[1]?.toLowerCase() !== country) {
       return false;
     }

@@ -35,23 +35,18 @@ export default function HomePage() {
     e.preventDefault();
     const params = new URLSearchParams();
     if (destination) {
-      // The search logic uses the country, so we'll try to extract it.
-      // This is a simple implementation. A more robust solution might use a location API.
-      const locationParts = destination.split(',').map(p => p.trim());
-      const country = locationParts.length > 1 ? locationParts[locationParts.length - 1] : locationParts[0];
-      params.set('country', country.toLowerCase());
+      params.set('location', destination);
     }
     if (date) {
-      // The current filter logic doesn't use date, but we'll pass it for future use.
       params.set('date', format(date, 'yyyy-MM-dd'));
     }
     if (guests) {
-      // The current filter logic doesn't use guests, but we'll pass it for future use.
       params.set('guests', guests);
     }
     router.push(`/search?${params.toString()}`);
   };
 
+  const isSearchDisabled = !destination || !date || !guests;
 
   return (
     <div className="flex flex-col min-h-dvh">
@@ -140,7 +135,7 @@ export default function HomePage() {
                   </div>
                 </div>
                 <div className="md:col-span-2">
-                  <Button type="submit" className="w-full">
+                  <Button type="submit" className="w-full" disabled={isSearchDisabled}>
                       <Search className="mr-2 h-4 w-4" />
                       Search
                   </Button>

@@ -76,6 +76,10 @@ export function BookingForm({ listingId }: { listingId: string }) {
     },
   });
 
+  const { watch } = form;
+  const startDate = watch('startDate');
+  const endDate = watch('endDate');
+
   useEffect(() => {
     if (state.isSubmitted && state.isValid) {
       router.push(`/confirmation/${Date.now()}`);
@@ -103,6 +107,8 @@ export function BookingForm({ listingId }: { listingId: string }) {
                 </CardHeader>
                 <CardContent className="space-y-4">
                     <input type="hidden" name="listingId" value={listingId} />
+                    {startDate && <input type="hidden" name="startDate" value={startDate.toISOString()} />}
+                    {endDate && <input type="hidden" name="endDate" value={endDate.toISOString()} />}
                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                         <FormField
                             control={form.control}
@@ -173,7 +179,7 @@ export function BookingForm({ listingId }: { listingId: string }) {
                                         mode="single"
                                         selected={field.value}
                                         onSelect={field.onChange}
-                                        disabled={(date) => date < new Date(new Date().setHours(0, 0, 0, 0))}
+                                        disabled={(date) => date < new Date(new Date().setHours(0, 0, 0, 0)) || (startDate && date < startDate)}
                                         initialFocus
                                     />
                                     </PopoverContent>

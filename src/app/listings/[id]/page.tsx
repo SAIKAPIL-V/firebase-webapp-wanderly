@@ -12,20 +12,14 @@ import {
 import {
   Card,
   CardContent,
-  CardFooter,
   CardHeader,
   CardTitle,
 } from '@/components/ui/card';
-import { Badge } from '@/components/ui/badge';
-import { Button } from '@/components/ui/button';
-import { Separator } from '@/components/ui/separator';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
 import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
-import { Calendar } from '@/components/ui/calendar';
-import { Star, MapPin, Users, CheckCircle, CalendarDays } from 'lucide-react';
-import { formatPrice } from '@/lib/utils';
+import { Star, MapPin, CheckCircle } from 'lucide-react';
 import type { Review } from '@/lib/types';
-import { Label } from '@/components/ui/label';
+import { BookingWidget } from './booking-widget';
 
 
 function Rating({ rating, count }: { rating: number; count: number }) {
@@ -80,11 +74,6 @@ export default function ListingDetailPage({ params }: { params: { id: string } }
     notFound();
   }
   
-  const dailyPrice = listing.basePrice;
-  const serviceFee = 2800;
-  const taxes = dailyPrice * 0.1;
-  const totalPrice = dailyPrice + serviceFee + taxes;
-
   return (
     <div className="container mx-auto px-4 md:px-6 py-8">
       <div className="mb-6">
@@ -176,53 +165,7 @@ export default function ListingDetailPage({ params }: { params: { id: string } }
 
         <aside className="lg:col-span-1 mt-8 lg:mt-0">
           <div className="sticky top-24">
-            <Card className="shadow-lg">
-              <CardHeader>
-                <div className="flex justify-between items-center">
-                    <p className="text-2xl font-bold font-headline">{formatPrice(listing.basePrice)}</p>
-                    <span className="text-sm font-normal text-muted-foreground">/{listing.type === 'hotel' ? 'night' : 'person'}</span>
-                </div>
-              </CardHeader>
-              <CardContent className="space-y-4">
-                <div className="space-y-2">
-                  <Label htmlFor="date" className="flex items-center"><CalendarDays className="mr-2 h-4 w-4"/>Dates</Label>
-                  <Calendar mode="single" selected={new Date()} onSelect={() => {}} className="rounded-md border p-0" />
-                </div>
-                <div className="space-y-2">
-                    <Label htmlFor="guests" className="flex items-center"><Users className="mr-2 h-4 w-4"/>Guests</Label>
-                    <div className="flex items-center gap-2">
-                        <Button variant="outline" size="icon">-</Button>
-                        <span className="font-bold w-12 text-center">2</span>
-                        <Button variant="outline" size="icon">+</Button>
-                    </div>
-                </div>
-                <Separator />
-                <div className="space-y-2 text-sm">
-                    <div className="flex justify-between">
-                        <span className="text-muted-foreground">{formatPrice(dailyPrice)} x 1 {listing.type === 'hotel' ? 'night' : 'person'}</span>
-                        <span>{formatPrice(dailyPrice)}</span>
-                    </div>
-                    <div className="flex justify-between">
-                        <span className="text-muted-foreground">Service fee</span>
-                        <span>{formatPrice(serviceFee)}</span>
-                    </div>
-                    <div className="flex justify-between">
-                        <span className="text-muted-foreground">Taxes</span>
-                        <span>{formatPrice(taxes)}</span>
-                    </div>
-                </div>
-                <Separator />
-                <div className="flex justify-between font-bold text-lg">
-                    <span>Total</span>
-                    <span>{formatPrice(totalPrice)}</span>
-                </div>
-              </CardContent>
-              <CardFooter>
-                <Button asChild size="lg" className="w-full">
-                    <Link href={`/book/${listing.id}`}>Book Now</Link>
-                </Button>
-              </CardFooter>
-            </Card>
+            <BookingWidget listing={listing} />
           </div>
         </aside>
       </div>

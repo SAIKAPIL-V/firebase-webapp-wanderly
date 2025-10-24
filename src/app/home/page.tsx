@@ -102,6 +102,11 @@ export default function HomePage() {
               <ListingCard key={listing.id} listing={listing} />
             ))}
           </div>
+           <div className="mt-12 text-center">
+            <Button asChild size="lg">
+              <Link href="/search?type=tour,package">Explore More Places</Link>
+            </Button>
+          </div>
         </div>
       </section>
 
@@ -120,14 +125,14 @@ export default function HomePage() {
               <ListingCard key={listing.id} listing={listing} />
             ))}
           </div>
+           <div className="mt-12 text-center">
+            <Button asChild size="lg">
+              <Link href="/hotels">Explore More Hotels</Link>
+            </Button>
+          </div>
         </div>
       </section>
 
-      <div className="py-12 md:py-20 text-center bg-background">
-          <Button asChild size="lg">
-            <Link href="/search">Explore More Listings</Link>
-          </Button>
-        </div>
     </div>
   );
 }

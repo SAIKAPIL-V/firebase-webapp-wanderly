@@ -4,13 +4,11 @@ import { ListingCard } from '@/components/listing-card';
 import { Filters } from './filters';
 import type { Listing } from '@/lib/types';
 
-export default async function SearchPage({
+export default function SearchPage({
   searchParams,
 }: {
   searchParams: { [key: string]: string | string[] | undefined };
 }) {
-  // Ensure searchParams are resolved before use
-  await new Promise(resolve => setTimeout(resolve, 0));
 
   const filteredListings = listings.filter((listing: Listing) => {
     const country = searchParams.country as string | undefined;
@@ -18,7 +16,7 @@ export default async function SearchPage({
     const price = searchParams.price ? Number(searchParams.price) : undefined;
     const rating = searchParams.rating ? Number(searchParams.rating) : undefined;
 
-    if (country && listing.location.split(', ')[1].toLowerCase() !== country) {
+    if (country && listing.location.split(', ')[1]?.toLowerCase() !== country) {
       return false;
     }
 
@@ -37,6 +35,20 @@ export default async function SearchPage({
     return true;
   });
 
+  const hotelListings = filteredListings.filter(l => l.type === 'hotel');
+  const placeListings = filteredListings.filter(l => l.type === 'tour' || l.type === 'package');
+  
+  const typeParam = searchParams.type as string | undefined;
+  let resultMessage;
+  if (typeParam === 'hotel') {
+    resultMessage = `We found ${hotelListings.length} amazing hotels for you.`;
+  } else if (typeParam === 'tour,package' || typeParam === 'package,tour' || typeParam === 'tour' || typeParam === 'package') {
+    resultMessage = `We found ${placeListings.length} amazing places for you.`;
+  } else {
+    resultMessage = `We found ${filteredListings.length} amazing results for you.`;
+  }
+
+
   return (
     <div className="container mx-auto px-4 md:px-6 py-8">
       <div className="mb-8">
@@ -44,7 +56,7 @@ export default async function SearchPage({
           Search Results
         </h1>
         <p className="mt-2 text-muted-foreground md:text-lg">
-          We found {filteredListings.length} amazing places for you.
+          {resultMessage}
         </p>
       </div>
 
@@ -57,10 +69,27 @@ export default async function SearchPage({
 
         <main className="lg:col-span-3">
             {filteredListings.length > 0 ? (
-                <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-6">
-                    {filteredListings.map((listing) => (
-                    <ListingCard key={listing.id} listing={listing} />
-                    ))}
+                <div className="space-y-12">
+                  {placeListings.length > 0 && (
+                    <section>
+                      <h2 className="text-2xl font-headline font-bold mb-6">Places</h2>
+                      <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-6">
+                          {placeListings.map((listing) => (
+                          <ListingCard key={listing.id} listing={listing} />
+                          ))}
+                      </div>
+                    </section>
+                  )}
+                  {hotelListings.length > 0 && (
+                     <section>
+                      <h2 className="text-2xl font-headline font-bold mb-6">Hotels</h2>
+                      <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-6">
+                          {hotelListings.map((listing) => (
+                          <ListingCard key={listing.id} listing={listing} />
+                          ))}
+                      </div>
+                    </section>
+                  )}
                 </div>
             ) : (
                 <div className="flex flex-col items-center justify-center text-center py-16">

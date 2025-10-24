@@ -33,16 +33,16 @@ function GoogleIcon() {
 export default function LoginPage() {
   const auth = useAuth();
   const router = useRouter();
-  const { user } = useUser();
+  const { user, isUserLoading } = useUser();
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
   const [error, setError] = useState<string | null>(null);
 
   useEffect(() => {
-    if (user) {
+    if (!isUserLoading && user) {
       router.push('/home');
     }
-  }, [user, router]);
+  }, [user, isUserLoading, router]);
 
   const handleGoogleSignIn = async () => {
     const provider = new GoogleAuthProvider();
@@ -66,6 +66,10 @@ export default function LoginPage() {
       console.error("Error signing in with email and password: ", error);
     }
   };
+
+  if (isUserLoading) {
+    return null; // or a loading spinner
+  }
 
 
   return (

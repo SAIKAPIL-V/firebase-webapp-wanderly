@@ -24,8 +24,9 @@ export function BookingWidget({ listing }: { listing: Listing }) {
   
   const basePrice = listing.basePrice;
   const serviceFee = 2800; // Approx 35 USD in INR
-  const taxes = (basePrice * guests) * 0.1;
-  const totalPrice = (basePrice * guests) + serviceFee + taxes;
+  const pricePerItem = isPerPerson ? basePrice * guests : basePrice;
+  const taxes = pricePerItem * 0.1;
+  const totalPrice = pricePerItem + serviceFee + taxes;
 
 
   const handleGuestChange = (amount: number) => {
@@ -88,9 +89,9 @@ export function BookingWidget({ listing }: { listing: Listing }) {
           <div className="flex justify-between">
             <span className="text-muted-foreground">
               {formatPrice(listing.basePrice)} x {isPerPerson ? guests : 1}{' '}
-              {listing.type === 'hotel' ? 'night' : 'person(s)'}
+              {listing.type === 'hotel' ? 'night(s)' : 'person(s)'}
             </span>
-            <span>{formatPrice(listing.basePrice * (isPerPerson ? guests : 1))}</span>
+            <span>{formatPrice(pricePerItem)}</span>
           </div>
           <div className="flex justify-between">
             <span className="text-muted-foreground">Service fee</span>

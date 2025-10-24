@@ -420,6 +420,48 @@ export const listings: Listing[] = [
     amenities: ['Panoramic Harbour Views', 'Paperless Check-in', 'Complimentary Maxi-Bar', 'Luxury Wellness'],
     rating: 4.9,
     reviewsCount: 950,
+  },
+  {
+    id: '31',
+    title: 'The Taj Mahal Palace, Mumbai',
+    type: 'hotel',
+    location: 'Mumbai, India',
+    description: 'An iconic, sea-facing landmark in the heart of Mumbai, standing in stately grandeur since 1903. This flagship hotel of the Taj Group offers panoramic views of the Arabian Sea and the Gateway of India.',
+    images: placeholderImages.filter(img => img.id.includes('taj-mumbai')),
+    basePrice: 25000,
+    capacity: 2,
+    hostId: 'host24',
+    amenities: ['Sea View', 'Jiva Spa', '9 Iconic Restaurants', 'Palace Butler Service', 'Pool'],
+    rating: 4.9,
+    reviewsCount: 12000
+  },
+  {
+    id: '32',
+    title: 'Taj Lake Palace, Udaipur',
+    type: 'hotel',
+    location: 'Udaipur, India',
+    description: 'A spectacular floating vision in white marble on Lake Pichola, the Taj Lake Palace is a former royal summer palace. Arrive by boat and enter a world of fairytale romance.',
+    images: placeholderImages.filter(img => img.id.includes('taj-udaipur')),
+    basePrice: 55000,
+    capacity: 2,
+    hostId: 'host25',
+    amenities: ['Lake Views', 'Royal Butlers', 'Jiva Spa Boat', 'Heritage Walks', 'Astrologer'],
+    rating: 5,
+    reviewsCount: 3500
+  },
+  {
+    id: '33',
+    title: 'Rambagh Palace, Jaipur',
+    type: 'hotel',
+    location: 'Jaipur, India',
+    description: 'Once the residence of the Maharaja of Jaipur, Rambagh Palace is a living legend. Stroll through the elaborate Mughal gardens and experience royal hospitality.',
+    images: placeholderImages.filter(img => img.id.includes('taj-jaipur')),
+    basePrice: 48000,
+    capacity: 2,
+    hostId: 'host26',
+    amenities: ['Mughal Gardens', 'Indoor & Outdoor Pools', 'Jiva Spa', 'Polo Bar', 'Vintage Car City Tours'],
+    rating: 4.9,
+    reviewsCount: 2800
   }
 ];
 
@@ -436,5 +478,7 @@ export const bookings: Booking[] = [
     { id: 'b2', listingId: '2', userId: 'user123', startDate: '2024-07-05', endDate: '2024-07-10', guests: 2, priceTotal: 140000, status: 'confirmed', paymentIntentId: 'pi_2', createdAt: '2024-05-15' },
     { id: 'b3', listingId: '4', userId: 'user123', startDate: '2023-12-20', endDate: '2023-12-27', guests: 4, priceTotal: 224000, status: 'confirmed', paymentIntentId: 'pi_3', createdAt: '2023-10-01' },
 ];
+
+    
 
     

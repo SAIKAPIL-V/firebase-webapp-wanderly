@@ -485,6 +485,60 @@
       "description": "The Sky Lounge at the hotel.",
       "imageUrl": "https://cdn.tatlerasia.com/tatlerasia/i/2021/09/03165203-the-upper-house-sky-lounge_cover_1500x1000.jpg",
       "imageHint": "sky lounge"
+    },
+    {
+      "id": "hotel-taj-mumbai",
+      "description": "The Taj Mahal Palace hotel in Mumbai.",
+      "imageUrl": "https://www.tajhotels.com/content/dam/luxury/hotels/Taj-Mahal-Palace-Mumbai/images/4x3/View-of-the-hotel-shot-from-the-Gateway-of-India-4x3.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
+      "imageHint": "mumbai hotel"
+    },
+    {
+      "id": "hotel-taj-mumbai-2",
+      "description": "Grand Luxury Suite at The Taj Mahal Palace.",
+      "imageUrl": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/23/94/28/05/the-taj-mahal-palace-mumbai.jpg?w=1200&h=-1&s=1",
+      "imageHint": "luxury suite"
+    },
+    {
+      "id": "hotel-taj-mumbai-3",
+      "description": "The poolside at The Taj Mahal Palace, Mumbai.",
+      "imageUrl": "https://www.tajhotels.com/content/dam/luxury/hotels/Taj-Mahal-Palace-Mumbai/images/4x3/The-Poolside-4x3.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
+      "imageHint": "hotel poolside"
+    },
+    {
+      "id": "hotel-taj-udaipur",
+      "description": "Taj Lake Palace in Udaipur.",
+      "imageUrl": "https://www.tajhotels.com/content/dam/luxury/hotels/Taj-Lake-Palace-Udaipur/images/images2/Facade-4x3.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
+      "imageHint": "lake palace"
+    },
+    {
+      "id": "hotel-taj-udaipur-2",
+      "description": "Courtyard of the Taj Lake Palace.",
+      "imageUrl": "https://media-cdn.tripadvisor.com/media/photo-s/0e/dc/7f/f7/taj-lake-palace.jpg",
+      "imageHint": "palace courtyard"
+    },
+    {
+      "id": "hotel-taj-udaipur-3",
+      "description": "Luxury suite at Taj Lake Palace.",
+      "imageUrl": "https://www.tajhotels.com/content/dam/luxury/hotels/Taj-Lake-Palace-Udaipur/images/new-images/Grand-Royal-Suite-Bedroom-master.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
+      "imageHint": "royal suite"
+    },
+    {
+      "id": "hotel-taj-jaipur",
+      "description": "Rambagh Palace in Jaipur.",
+      "imageUrl": "https://www.tajhotels.com/content/dam/luxury/rambagh-palace/Rambagh-Facade-New.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
+      "imageHint": "jaipur palace"
+    },
+    {
+      "id": "hotel-taj-jaipur-2",
+      "description": "The poolside of Rambagh Palace.",
+      "imageUrl": "https://assets.cntraveller.in/photos/60ba03810f3a53624c938831/16:9/w_2560%2Cc_limit/Rambagh-Palace-outdoor-pool-min.jpg",
+      "imageHint": "palace pool"
+    },
+    {
+      "id": "hotel-taj-jaipur-3",
+      "description": "A royal suite at Rambagh Palace.",
+      "imageUrl": "https://www.tajhotels.com/content/dam/luxury/hotels/Rambagh-Palace-Jaipur/images/rooms-and-suites/Historical-Suite-Bedroom-1.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
+      "imageHint": "royal suite"
     }
   ]
 }

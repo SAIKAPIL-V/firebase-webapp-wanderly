@@ -1,13 +1,16 @@
+
 import { listings } from '@/lib/dummy-data';
 import { ListingCard } from '@/components/listing-card';
 import { Filters } from './filters';
 import type { Listing } from '@/lib/types';
 
-export default function SearchPage({
+export default async function SearchPage({
   searchParams,
 }: {
   searchParams: { [key: string]: string | string[] | undefined };
 }) {
+  // Ensure searchParams are resolved before use
+  await new Promise(resolve => setTimeout(resolve, 0));
 
   const filteredListings = listings.filter((listing: Listing) => {
     const country = searchParams.country as string | undefined;

@@ -104,6 +104,12 @@
     },
     {
       "id": "tour-tajmahal-2",
+      "description": "A stunning day view of the Taj Mahal.",
+      "imageUrl": "https://www.tajmahal.gov.in/images/tajmahal-view/day/1.jpg",
+      "imageHint": "taj mahal day"
+    },
+    {
+      "id": "tour-tajmahal-3",
       "description": "Agra Fort in India.",
       "imageUrl": "https://images.unsplash.com/photo-1600195544116-75f639434193?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhZ3JhJTIwZm9ydHxlbnwwfHx8fDE3NjM0Mzk0MDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "agra fort"

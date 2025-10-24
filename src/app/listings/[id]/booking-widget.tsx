@@ -18,12 +18,14 @@ import { Label } from '@/components/ui/label';
 
 export function BookingWidget({ listing }: { listing: Listing }) {
   const [date, setDate] = useState<Date | undefined>(new Date());
-  const [guests, setGuests] = useState(2);
+  const [guests, setGuests] = useState(1);
 
-  const dailyPrice = listing.basePrice;
-  const serviceFee = 2800;
-  const taxes = dailyPrice * 0.1;
-  const totalPrice = dailyPrice + serviceFee + taxes;
+  const isPerPerson = listing.type === 'tour' || listing.type === 'package';
+  
+  const basePrice = listing.basePrice * (isPerPerson ? guests : 1);
+  const serviceFee = 2800; // Approx 35 USD in INR
+  const taxes = basePrice * 0.1;
+  const totalPrice = basePrice + serviceFee + taxes;
 
   const handleGuestChange = (amount: number) => {
     setGuests((prev) => Math.max(1, Math.min(listing.capacity, prev + amount)));
@@ -83,10 +85,10 @@ export function BookingWidget({ listing }: { listing: Listing }) {
         <div className="space-y-2 text-sm">
           <div className="flex justify-between">
             <span className="text-muted-foreground">
-              {formatPrice(dailyPrice)} x 1{' '}
-              {listing.type === 'hotel' ? 'night' : 'person'}
+              {formatPrice(listing.basePrice)} x {isPerPerson ? guests : 1}{' '}
+              {listing.type === 'hotel' ? 'night' : 'person(s)'}
             </span>
-            <span>{formatPrice(dailyPrice)}</span>
+            <span>{formatPrice(basePrice)}</span>
           </div>
           <div className="flex justify-between">
             <span className="text-muted-foreground">Service fee</span>

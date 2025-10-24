@@ -14,10 +14,10 @@ export default function BookingPage({ params }: { params: { id: string } }) {
     notFound();
   }
   
-  const dailyPrice = listing.basePrice;
+  const displayPrice = listing.basePrice;
   const serviceFee = 2800; // Approx 35 USD in INR
-  const taxes = dailyPrice * 0.1;
-  const totalPrice = dailyPrice + serviceFee + taxes;
+  const taxes = displayPrice * 0.1;
+  const totalPrice = displayPrice + serviceFee + taxes;
 
   return (
     <div className="container mx-auto max-w-6xl px-4 md:px-6 py-12">
@@ -57,10 +57,13 @@ export default function BookingPage({ params }: { params: { id: string } }) {
                     <CardContent className="p-4 pt-0">
                         <Separator className="my-4"/>
                         <h4 className="text-xl font-headline font-semibold mb-4">Price details</h4>
+                         <p className="text-sm text-muted-foreground mb-4">
+                            The final price will be calculated based on your selections.
+                         </p>
                          <div className="space-y-2 text-sm">
                             <div className="flex justify-between">
-                                <span className="text-muted-foreground">{formatPrice(dailyPrice)} x 1 {listing.type === 'hotel' ? 'night' : 'person'}</span>
-                                <span>{formatPrice(dailyPrice)}</span>
+                                <span className="text-muted-foreground">{formatPrice(displayPrice)} x 1 {listing.type === 'hotel' ? 'night' : 'person'}</span>
+                                <span>{formatPrice(displayPrice)}</span>
                             </div>
                             <div className="flex justify-between">
                                 <span className="text-muted-foreground">Service fee</span>

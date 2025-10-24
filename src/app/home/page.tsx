@@ -1,3 +1,5 @@
+'use client';
+
 import Image from 'next/image';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
@@ -15,6 +17,8 @@ import Link from 'next/link';
 
 export default function HomePage() {
   const heroImage = placeholderImages.find((img) => img.id === 'hero');
+  const featuredPlaces = listings.filter(l => l.type === 'tour' || l.type === 'package').slice(0, 4);
+  const featuredHotels = listings.filter(l => l.type === 'hotel').slice(0, 4);
 
   return (
     <div className="flex flex-col min-h-dvh">
@@ -87,24 +91,43 @@ export default function HomePage() {
         <div className="container mx-auto px-4 md:px-6">
           <div className="text-center">
             <h2 className="text-3xl md:text-4xl font-headline font-bold">
-              Featured Listings
+              Featured Places
             </h2>
             <p className="mt-2 text-muted-foreground md:text-lg">
-              Explore our hand-picked selection of top-rated tours and stays.
+              Explore our hand-picked selection of top-rated tours and packages.
             </p>
           </div>
           <div className="mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 md:gap-8">
-            {listings.slice(0, 8).map((listing) => (
+            {featuredPlaces.map((listing) => (
               <ListingCard key={listing.id} listing={listing} />
             ))}
           </div>
-          <div className="mt-12 text-center">
-            <Button asChild size="lg">
-              <Link href="/search">Explore More</Link>
-            </Button>
+        </div>
+      </section>
+
+       <section className="py-12 md:py-20 bg-secondary/50">
+        <div className="container mx-auto px-4 md:px-6">
+          <div className="text-center">
+            <h2 className="text-3xl md:text-4xl font-headline font-bold">
+              Featured Hotels
+            </h2>
+            <p className="mt-2 text-muted-foreground md:text-lg">
+              Rest easy with our selection of highly-rated hotels.
+            </p>
+          </div>
+          <div className="mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 md:gap-8">
+            {featuredHotels.map((listing) => (
+              <ListingCard key={listing.id} listing={listing} />
+            ))}
           </div>
         </div>
       </section>
+
+      <div className="py-12 md:py-20 text-center bg-background">
+          <Button asChild size="lg">
+            <Link href="/search">Explore More Listings</Link>
+          </Button>
+        </div>
     </div>
   );
 }

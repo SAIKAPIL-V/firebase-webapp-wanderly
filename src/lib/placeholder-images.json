@@ -140,12 +140,6 @@
     },
     {
       "id": "tour-jaipur-2",
-      "description": "Amber Fort in Jaipur.",
-      "imageUrl": "https://images.unsplash.com/photo-1626210339962-43b55a305988?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhbWJlciUyMGZvcnR8ZW58MHx8fHwxNzYzNDM5NDQ3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "amber fort"
-    },
-    {
-      "id": "tour-jaipur-3",
       "description": "Jal Mahal palace in Jaipur.",
       "imageUrl": "https://static.toiimg.com/img/115224983/Master.jpg",
       "imageHint": "jal mahal"
@@ -158,12 +152,6 @@
     },
     {
       "id": "package-kerala-2",
-      "description": "Tea plantations in Munnar, Kerala.",
-      "imageUrl": "https://images.unsplash.com/photo-1593361668953-290c3c721a7a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtdW5uYXIlMjB0ZWElMjBwbGFudGF0aW9ufGVufDB8fHx8MTc2MzQzOTUwNnww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "tea plantation"
-    },
-    {
-      "id": "package-kerala-3",
       "description": "Another view of a houseboat in Kerala.",
       "imageUrl": "https://www.keralaholidays.com/uploads/tourpackages/main/wwww.jpg",
       "imageHint": "kerala houseboat"
@@ -200,15 +188,33 @@
     },
     {
       "id": "package-goa-2",
-      "description": "Colorful beach shacks in Goa.",
-      "imageUrl": "https://images.unsplash.com/photo-1590374899203-616c738096b4?q=80&w=1932&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-      "imageHint": "beach shack"
-    },
-    {
-      "id": "package-goa-3",
       "description": "An aerial view of a Goan beach.",
       "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKYeAtlsj5o4FXzlXgOON1v6c-x2WwMMFdYDPD6IUgu2SkuwAsFCtgPLH2BAN-zlsnPhA&usqp=CAU",
       "imageHint": "goa aerial"
+    },
+    {
+      "id": "hotel-oberoi-agra",
+      "description": "Luxury hotel exterior with Mughal-inspired design.",
+      "imageUrl": "https://images.unsplash.com/photo-1621293954908-8984a1c7c903?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "imageHint": "luxury hotel"
+    },
+    {
+      "id": "hotel-oberoi-agra-2",
+      "description": "Hotel pool area with a view.",
+      "imageUrl": "https://www.oberoihotels.com/-/media/oberoi-hotels/website-images/the-oberoi-amarvilas-agra/pool-and-spa/new-pool/pool-night-view-1-3000x1600.jpg",
+      "imageHint": "hotel pool"
+    },
+    {
+      "id": "hotel-ritz-kyoto",
+      "description": "Serene interior of The Ritz-Carlton, Kyoto.",
+      "imageUrl": "https://www.discoverkyoto.com/wp-content/uploads/2023/04/ritz-carlton-kyoto-the-ritz-carlton-suite-living-room-2000x1250-1.jpg",
+      "imageHint": "luxury interior"
+    },
+    {
+      "id": "hotel-ritz-kyoto-2",
+      "description": "Hotel exterior along the Kamogawa river.",
+      "imageUrl": "https://news.maxabout.com/wp-content/uploads/2019/04/Ritz-Carlton-Kyoto-2-1024x683.jpg",
+      "imageHint": "hotel exterior"
     }
   ]
 }

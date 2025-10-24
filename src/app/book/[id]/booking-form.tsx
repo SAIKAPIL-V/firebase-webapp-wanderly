@@ -1,6 +1,8 @@
+
 'use client';
 
-import { useFormState, useFormStatus } from 'react-dom';
+import { useFormStatus } from 'react-dom';
+import { useActionState } from 'react';
 import { useForm } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';
 import { z } from 'zod';
@@ -63,7 +65,7 @@ function SubmitButton() {
 }
 
 export function BookingForm({ listingId }: { listingId: string }) {
-  const [state, formAction] = useFormState(handleBookingValidation, initialState);
+  const [state, formAction] = useActionState(handleBookingValidation, initialState);
   const router = useRouter();
 
   const form = useForm<BookingFormValues>({

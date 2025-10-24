@@ -15,7 +15,7 @@ import { WanderlyIcon } from '@/components/icons';
 import { useAuth } from '@/firebase';
 import { useRouter } from 'next/navigation';
 import { useState, useEffect } from 'react';
-import { GoogleAuthProvider, signInWithPopup, createUserWithEmailAndPassword, updateProfile } from 'firebase/auth';
+import { GoogleAuthProvider, signInWithRedirect, getRedirectResult, createUserWithEmailAndPassword, updateProfile } from 'firebase/auth';
 import { useUser } from '@/firebase';
 
 function GoogleIcon() {
@@ -43,12 +43,27 @@ export default function SignupPage() {
       router.push('/dashboard');
     }
   }, [user, isUserLoading, router]);
+  
+  useEffect(() => {
+    if (isUserLoading) return;
+    const handleRedirectResult = async () => {
+      try {
+        const result = await getRedirectResult(auth);
+        if (result?.user) {
+          router.push('/dashboard');
+        }
+      } catch (error: any) {
+        setError(error.message);
+        console.error("Error getting redirect result: ", error);
+      }
+    };
+    handleRedirectResult();
+  }, [isUserLoading, auth, router]);
 
   const handleGoogleSignIn = async () => {
     const provider = new GoogleAuthProvider();
     try {
-      await signInWithPopup(auth, provider);
-      router.push('/dashboard');
+      await signInWithRedirect(auth, provider);
     } catch (error: any) {
       setError(error.message);
       console.error("Error signing in with Google: ", error);
@@ -70,7 +85,7 @@ export default function SignupPage() {
     }
   };
   
-  if (isUserLoading || user) {
+  if (isUserLoading || (!isUserLoading && user)) {
     return null;
   }
 

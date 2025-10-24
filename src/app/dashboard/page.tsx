@@ -1,3 +1,4 @@
+'use client';
 import Link from 'next/link';
 import Image from 'next/image';
 import { bookings, listings } from '@/lib/dummy-data';
@@ -14,6 +15,7 @@ import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
 import { Badge } from '@/components/ui/badge';
 import { Calendar, MapPin } from 'lucide-react';
 import { format } from 'date-fns';
+import { useState, useEffect } from 'react';
 
 function BookingCard({ bookingId }: { bookingId: string }) {
   const booking = bookings.find((b) => b.id === bookingId);
@@ -74,8 +76,17 @@ function BookingCard({ bookingId }: { bookingId: string }) {
 }
 
 export default function DashboardPage() {
-    const upcomingBookings = bookings.filter(b => new Date(b.endDate) >= new Date());
-    const pastBookings = bookings.filter(b => new Date(b.endDate) < new Date());
+    const [today, setToday] = useState(new Date());
+
+    useEffect(() => {
+        // To avoid hydration mismatch, we set the date on the client.
+        const now = new Date();
+        now.setHours(0, 0, 0, 0); // Set to start of day for consistent comparison
+        setToday(now);
+    }, []);
+
+    const upcomingBookings = bookings.filter(b => new Date(b.endDate) >= today);
+    const pastBookings = bookings.filter(b => new Date(b.endDate) < today);
 
   return (
     <div className="container mx-auto px-4 md:px-6 py-8">

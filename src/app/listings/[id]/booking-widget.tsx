@@ -24,8 +24,8 @@ export function BookingWidget({ listing }: { listing: Listing }) {
   
   const basePrice = listing.basePrice;
   const serviceFee = 2800; // Approx 35 USD in INR
-  const taxes = (basePrice * (isPerPerson ? guests : 1)) * 0.1;
-  const totalPrice = (basePrice * (isPerPerson ? guests : 1)) + serviceFee + taxes;
+  const taxes = (basePrice * guests) * 0.1;
+  const totalPrice = (basePrice * guests) + serviceFee + taxes;
 
 
   const handleGuestChange = (amount: number) => {

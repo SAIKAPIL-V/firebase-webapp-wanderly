@@ -188,7 +188,7 @@ export function BookingForm({ listingId }: { listingId: string }) {
                             <FormItem>
                                 <FormLabel>Number of Guests</FormLabel>
                                 <FormControl>
-                                    <Input type="number" min="1" placeholder="2" {...field} />
+                                    <Input type="number" min="1" placeholder="1" {...field} />
                                 </FormControl>
                                 <FormMessage />
                             </FormItem>

@@ -28,6 +28,7 @@ const nextConfig: NextConfig = {
       { hostname: 'dynamic-media-cdn.tripadvisor.com' },
       { hostname: 'media-cdn.tripadvisor.com' },
       { hostname: 'cf.bstatic.com' },
+      { hostname: 'www.mansfieldmtbuller.com.au' },
       { hostname: '**.com' },
       { hostname: '**.in' },
       { hostname: '**.org' },

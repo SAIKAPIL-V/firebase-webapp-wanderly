@@ -1,9 +1,15 @@
 'use client';
 
 import Image from 'next/image';
+import Link from 'next/link';
+import { useState } from 'react';
+import { format } from 'date-fns';
+import { cn } from '@/lib/utils';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
 import { Input } from '@/components/ui/input';
+import { Popover, PopoverContent, PopoverTrigger } from '@/components/ui/popover';
+import { Calendar } from '@/components/ui/calendar';
 import {
   Calendar as CalendarIcon,
   MapPin,
@@ -13,12 +19,12 @@ import {
 import { listings } from '@/lib/dummy-data';
 import { ListingCard } from '@/components/listing-card';
 import { placeholderImages } from '@/lib/placeholder-images';
-import Link from 'next/link';
 
 export default function HomePage() {
   const heroImage = placeholderImages.find((img) => img.id === 'hero');
   const featuredPlaces = listings.filter(l => l.type === 'tour' || l.type === 'package').slice(0, 4);
   const featuredHotels = listings.filter(l => l.type === 'hotel').slice(0, 4);
+  const [date, setDate] = useState<Date>();
 
   return (
     <div className="flex flex-col min-h-dvh">
@@ -59,10 +65,28 @@ export default function HomePage() {
                   <label htmlFor="date" className="text-sm font-medium text-left text-foreground">
                     Date
                   </label>
-                  <div className="relative">
-                    <CalendarIcon className="absolute left-3 top-1/2 -translate-y-1/2 h-5 w-5 text-muted-foreground" />
-                    <Input id="date" placeholder="Select your dates" className="pl-10" />
-                  </div>
+                  <Popover>
+                    <PopoverTrigger asChild>
+                      <Button
+                        variant={"outline"}
+                        className={cn(
+                          "w-full justify-start text-left font-normal pl-10",
+                          !date && "text-muted-foreground"
+                        )}
+                      >
+                        <CalendarIcon className="absolute left-3 top-1/2 -translate-y-1/2 h-5 w-5 text-muted-foreground" />
+                        {date ? format(date, "PPP") : <span>Pick a date</span>}
+                      </Button>
+                    </PopoverTrigger>
+                    <PopoverContent className="w-auto p-0">
+                      <Calendar
+                        mode="single"
+                        selected={date}
+                        onSelect={setDate}
+                        initialFocus
+                      />
+                    </PopoverContent>
+                  </Popover>
                 </div>
                 <div className="md:col-span-3 space-y-2">
                   <label htmlFor="guests" className="text-sm font-medium text-left text-foreground">

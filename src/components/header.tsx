@@ -57,8 +57,6 @@ export function Header() {
     await signOut(auth);
     router.push('/');
   };
-
-  const userAvatar = user?.photoURL || placeholderImages.find((img) => img.id === 'user-avatar-1')?.imageUrl;
   
   const isLoggedIn = !!user;
 
@@ -73,6 +71,25 @@ export function Header() {
         </>
       );
 
+      if (isMobile) {
+        return (
+           <SheetClose asChild key={link.href}>
+             <Button
+                variant="ghost"
+                asChild
+                className={cn(
+                  'justify-start w-full text-lg py-6',
+                  isActive
+                    ? 'bg-accent text-accent-foreground'
+                    : 'text-muted-foreground'
+                )}
+              >
+              <Link href={link.href}>{linkContent}</Link>
+            </Button>
+          </SheetClose>
+        )
+      }
+
       return (
         <Button
           key={link.href}
@@ -82,17 +99,10 @@ export function Header() {
             'justify-start',
             isActive
               ? 'bg-accent text-accent-foreground'
-              : 'text-muted-foreground',
-            isMobile ? 'w-full text-lg py-6' : 'w-auto'
+              : 'text-muted-foreground'
           )}
         >
-          {isMobile ? (
-            <SheetClose asChild>
-              <Link href={link.href}>{linkContent}</Link>
-            </SheetClose>
-          ) : (
-            <Link href={link.href}>{linkContent}</Link>
-          )}
+          <Link href={link.href}>{linkContent}</Link>
         </Button>
       );
     });
@@ -138,9 +148,6 @@ export function Header() {
               <DropdownMenuTrigger asChild>
                 <Button variant="ghost" className="relative h-9 w-9 rounded-full">
                   <Avatar className="h-9 w-9">
-                    {userAvatar && (
-                        <AvatarImage src={userAvatar} alt={user.displayName || "User Avatar"} />
-                    )}
                     <AvatarFallback>{user.displayName?.charAt(0) || user.email?.charAt(0) || 'U'}</AvatarFallback>
                   </Avatar>
                 </Button>
@@ -160,12 +167,6 @@ export function Header() {
                     <LayoutDashboard className="mr-2 h-4 w-4" />
                     <span>Dashboard</span>
                   </Link>
-                </DropdownMenuItem>
-                <DropdownMenuItem asChild>
-                    <Link href="/admin">
-                        <User className="mr-2 h-4 w-4" />
-                        <span>Admin</span>
-                    </Link>
                 </DropdownMenuItem>
                 <DropdownMenuSeparator />
                 <DropdownMenuItem onClick={handleLogout}>

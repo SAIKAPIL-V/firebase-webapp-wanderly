@@ -16,7 +16,7 @@ import { Separator } from '@/components/ui/separator';
 import { useAuth } from '@/firebase';
 import { useRouter } from 'next/navigation';
 import { useState, useEffect } from 'react';
-import { GoogleAuthProvider, signInWithPopup, signInWithEmailAndPassword } from 'firebase/auth';
+import { GoogleAuthProvider, signInWithRedirect, signInWithEmailAndPassword, getRedirectResult } from 'firebase/auth';
 import { useUser } from '@/firebase';
 
 function GoogleIcon() {
@@ -44,11 +44,26 @@ export default function LoginPage() {
     }
   }, [user, isUserLoading, router]);
 
+  useEffect(() => {
+    if (isUserLoading) return;
+    const handleRedirectResult = async () => {
+      try {
+        const result = await getRedirectResult(auth);
+        if (result?.user) {
+          router.push('/home');
+        }
+      } catch (error: any) {
+        setError(error.message);
+        console.error("Error getting redirect result: ", error);
+      }
+    };
+    handleRedirectResult();
+  }, [isUserLoading, auth, router]);
+
   const handleGoogleSignIn = async () => {
     const provider = new GoogleAuthProvider();
     try {
-      await signInWithPopup(auth, provider);
-      router.push('/home');
+      await signInWithRedirect(auth, provider);
     } catch (error: any) {
       setError(error.message);
       console.error("Error signing in with Google: ", error);
@@ -68,9 +83,8 @@ export default function LoginPage() {
   };
 
   if (isUserLoading) {
-    return null; // or a loading spinner
+    return null;
   }
-
 
   return (
     <div className="flex items-center justify-center min-h-[calc(100vh-8rem)] py-12 px-4">

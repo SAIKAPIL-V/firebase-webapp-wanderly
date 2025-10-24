@@ -22,7 +22,7 @@ export default async function SearchPage({
       return false;
     }
 
-    if (type && !type.split(',').includes(listing.type)) {
+    if (type && type.length > 0 && !type.split(',').includes(listing.type)) {
       return false;
     }
 

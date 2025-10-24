@@ -116,6 +116,7 @@ export default function HomePage() {
                         mode="single"
                         selected={date}
                         onSelect={setDate}
+                        disabled={(date) => date < new Date(new Date().setHours(0, 0, 0, 0))}
                         initialFocus
                       />
                     </PopoverContent>
@@ -134,6 +135,7 @@ export default function HomePage() {
                       className="pl-10" 
                       value={guests}
                       onChange={(e) => setGuests(e.target.value)}
+                      min="1"
                     />
                   </div>
                 </div>

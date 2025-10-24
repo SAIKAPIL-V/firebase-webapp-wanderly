@@ -41,6 +41,7 @@ import { useUser } from '@/firebase';
 
 const bookingFormSchema = z.object({
   listingId: z.string(),
+  email: z.string().email('Please enter a valid email address.'),
   startDate: z.date({
     required_error: 'A start date is required.',
   }),
@@ -78,6 +79,7 @@ export function BookingForm({ listingId }: { listingId: string }) {
     defaultValues: {
       listingId: listingId,
       guests: 1,
+      email: user?.email || '',
     },
   });
 
@@ -101,9 +103,9 @@ export function BookingForm({ listingId }: { listingId: string }) {
       };
       addBooking(newBooking as Booking);
 
-      if (user?.email) {
+      if (values.email) {
         sendEmail({
-          to: user.email,
+          to: values.email,
           subject: 'Your Booking is Confirmed!',
           body: `
             <h1>Booking Confirmation</h1>
@@ -141,6 +143,19 @@ export function BookingForm({ listingId }: { listingId: string }) {
                     <input type="hidden" name="listingId" value={listingId} />
                     {startDate && <input type="hidden" name="startDate" value={startDate.toISOString()} />}
                     {endDate && <input type="hidden" name="endDate" value={endDate.toISOString()} />}
+                     <FormField
+                        control={form.control}
+                        name="email"
+                        render={({ field }) => (
+                            <FormItem>
+                                <FormLabel>Confirmation Email</FormLabel>
+                                <FormControl>
+                                    <Input type="email" placeholder="your@email.com" {...field} />
+                                </FormControl>
+                                <FormMessage />
+                            </FormItem>
+                        )}
+                        />
                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                         <FormField
                             control={form.control}

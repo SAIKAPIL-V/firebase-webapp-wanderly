@@ -1,3 +1,4 @@
+
 'use client';
 
 import { useState, useEffect } from 'react';
@@ -28,7 +29,7 @@ export function Filters() {
   const pathname = usePathname();
   const searchParams = useSearchParams();
   
-  const countries = Array.from(new Set(listings.map(l => l.location.split(', ')[1])));
+  const countries = Array.from(new Set(listings.map(l => l.location.split(', ')[1]).filter(Boolean) as string[]));
 
   const [country, setCountry] = useState(searchParams.get('country') || 'all');
   const [types, setTypes] = useState<string[]>(searchParams.get('type')?.split(',') || []);

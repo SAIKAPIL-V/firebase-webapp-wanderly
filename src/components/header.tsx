@@ -1,0 +1,164 @@
+'use client';
+
+import Link from 'next/link';
+import { Button } from '@/components/ui/button';
+import {
+  Sheet,
+  SheetContent,
+  SheetTrigger,
+  SheetClose,
+} from '@/components/ui/sheet';
+import {
+  Menu,
+  Search,
+  Hotel,
+  Package,
+  Info,
+  Mail,
+  User,
+  LogOut,
+  LayoutDashboard,
+} from 'lucide-react';
+import { WanderlyIcon } from './icons';
+import {
+  DropdownMenu,
+  DropdownMenuContent,
+  DropdownMenuItem,
+  DropdownMenuLabel,
+  DropdownMenuSeparator,
+  DropdownMenuTrigger,
+} from './ui/dropdown-menu';
+import { Avatar, AvatarFallback, AvatarImage } from './ui/avatar';
+import { placeholderImages } from '@/lib/placeholder-images';
+import { usePathname } from 'next/navigation';
+import { cn } from '@/lib/utils';
+
+const navLinks = [
+  { href: '/search', label: 'Search', icon: Search },
+  { href: '/packages', label: 'Packages', icon: Package },
+  { href: '/hotels', label: 'Hotels', icon: Hotel },
+  { href: '/about', label: 'About', icon: Info },
+  { href: '/contact', label: 'Contact', icon: Mail },
+];
+
+export function Header() {
+  const pathname = usePathname();
+  const userAvatar = placeholderImages.find((img) => img.id === 'user-avatar-1');
+
+  // A mock check for user login state
+  const isLoggedIn = true;
+
+  const renderNavLinks = (isMobile: boolean) =>
+    navLinks.map((link) => {
+      const isActive = pathname === link.href;
+      const LinkComponent = isMobile ? SheetClose : 'div';
+      return (
+        <Button
+          key={link.href}
+          variant="ghost"
+          asChild
+          className={cn(
+            'justify-start',
+            isActive
+              ? 'bg-accent text-accent-foreground'
+              : 'text-muted-foreground',
+            isMobile ? 'w-full text-lg py-6' : 'w-auto'
+          )}
+        >
+          <LinkComponent asChild={isMobile}>
+            <Link href={link.href}>
+              <link.icon className="mr-2 h-4 w-4" />
+              {link.label}
+            </Link>
+          </LinkComponent>
+        </Button>
+      );
+    });
+
+  return (
+    <header className="sticky top-0 z-50 w-full border-b bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
+      <div className="container flex h-16 items-center">
+        <Sheet>
+          <SheetTrigger asChild>
+            <Button variant="ghost" size="icon" className="md:hidden">
+              <Menu className="h-6 w-6" />
+              <span className="sr-only">Toggle Menu</span>
+            </Button>
+          </SheetTrigger>
+          <SheetContent side="left" className="p-4">
+            <Link href="/" className="mb-8 flex items-center gap-2 text-lg font-bold font-headline">
+              <SheetClose asChild>
+                <WanderlyIcon className="h-6 w-6 text-primary" />
+              </SheetClose>
+              <SheetClose asChild>
+                <span>Wanderly</span>
+              </SheetClose>
+            </Link>
+            <nav className="flex flex-col gap-2">{renderNavLinks(true)}</nav>
+          </SheetContent>
+        </Sheet>
+        <div className="hidden md:flex items-center gap-6">
+          <Link
+            href="/"
+            className="flex items-center gap-2 text-lg font-bold font-headline"
+          >
+            <WanderlyIcon className="h-6 w-6 text-primary" />
+            <span>Wanderly</span>
+          </Link>
+          <nav className="flex items-center gap-2">
+            {renderNavLinks(false)}
+          </nav>
+        </div>
+
+        <div className="flex flex-1 items-center justify-end gap-4">
+          {isLoggedIn ? (
+            <DropdownMenu>
+              <DropdownMenuTrigger asChild>
+                <Button variant="ghost" className="relative h-9 w-9 rounded-full">
+                  <Avatar className="h-9 w-9">
+                    {userAvatar && (
+                        <AvatarImage src={userAvatar.imageUrl} alt="User Avatar" />
+                    )}
+                    <AvatarFallback>U</AvatarFallback>
+                  </Avatar>
+                </Button>
+              </DropdownMenuTrigger>
+              <DropdownMenuContent className="w-56" align="end" forceMount>
+                <DropdownMenuLabel className="font-normal">
+                  <div className="flex flex-col space-y-1">
+                    <p className="text-sm font-medium leading-none">User</p>
+                    <p className="text-xs leading-none text-muted-foreground">
+                      user@example.com
+                    </p>
+                  </div>
+                </DropdownMenuLabel>
+                <DropdownMenuSeparator />
+                <DropdownMenuItem asChild>
+                  <Link href="/dashboard">
+                    <LayoutDashboard className="mr-2 h-4 w-4" />
+                    <span>Dashboard</span>
+                  </Link>
+                </DropdownMenuItem>
+                <DropdownMenuItem asChild>
+                    <Link href="/admin">
+                        <User className="mr-2 h-4 w-4" />
+                        <span>Admin</span>
+                    </Link>
+                </DropdownMenuItem>
+                <DropdownMenuSeparator />
+                <DropdownMenuItem>
+                  <LogOut className="mr-2 h-4 w-4" />
+                  <span>Log out</span>
+                </DropdownMenuItem>
+              </DropdownMenuContent>
+            </DropdownMenu>
+          ) : (
+            <Button asChild>
+              <Link href="/login">Login</Link>
+            </Button>
+          )}
+        </div>
+      </div>
+    </header>
+  );
+}

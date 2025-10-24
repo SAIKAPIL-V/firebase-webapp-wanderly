@@ -1,3 +1,106 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero",
+      "description": "A stunning mountain landscape at sunrise.",
+      "imageUrl": "https://images.unsplash.com/photo-1478088913771-e3a36f50bb63?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bW91bnRhaW4lMjBsYW5kc2NhcGV8ZW58MHx8fHwxNzYxMjIwODgzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mountain landscape"
+    },
+    {
+      "id": "tour-paris",
+      "description": "Eiffel Tower in Paris.",
+      "imageUrl": "https://images.unsplash.com/photo-1619794578892-cbdd3ff81c95?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZWlmZmVsJTIwdG93ZXJ8ZW58MHx8fHwxNzYxMjA0NjU0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "eiffel tower"
+    },
+    {
+      "id": "tour-paris-2",
+      "description": "Louvre Museum exterior.",
+      "imageUrl": "https://images.unsplash.com/photo-1491156855053-9cdff72c7f85?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxtdXNldW18ZW58MHx8fHwxNzYxMjkzOTIzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "museum"
+    },
+    {
+      "id": "tour-kyoto",
+      "description": "Fushimi Inari Shrine in Kyoto.",
+      "imageUrl": "https://images.unsplash.com/photo-1585028281328-54ec883cd7cf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxzaHJpbmV8ZW58MHx8fHwxNzYxMjkzOTIzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "shrine"
+    },
+    {
+      "id": "tour-kyoto-2",
+      "description": "Arashiyama Bamboo Grove.",
+      "imageUrl": "https://images.unsplash.com/photo-1500215238115-1322078d92a3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxiYW1ib28lMjBmb3Jlc3R8ZW58MHx8fHwxNzYxMjkzOTI0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "bamboo forest"
+    },
+    {
+      "id": "hotel-bali",
+      "description": "Luxury resort in Bali with an infinity pool.",
+      "imageUrl": "https://images.unsplash.com/photo-1582719508461-905c673771fd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxyZXNvcnQlMjBwb29sfGVufDB8fHx8MTc2MTI0MjUyNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "resort pool"
+    },
+    {
+      "id": "hotel-bali-2",
+      "description": "Beachfront villa in Bali.",
+      "imageUrl": "https://images.unsplash.com/photo-1543489822-c49534f3271f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxiZWFjaCUyMHZpbGxhfGVufDB8fHx8MTc2MTI0ODgxNXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "beach villa"
+    },
+    {
+      "id": "package-alps",
+      "description": "Skiing in the Swiss Alps.",
+      "imageUrl": "https://images.unsplash.com/photo-1737921570562-fc123331fa4e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxza2lpbmclMjBhbHBzfGVufDB8fHx8MTc2MTI5MzkyM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "skiing alps"
+    },
+    {
+      "id": "package-alps-2",
+      "description": "A cozy chalet in the mountains.",
+      "imageUrl": "https://images.unsplash.com/photo-1704831862404-0affc8991086?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxtb3VudGFpbiUyMGNoYWxldHxlbnwwfHx8fDE3NjEyOTE1MDR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mountain chalet"
+    },
+    {
+      "id": "tour-rome",
+      "description": "The Colosseum in Rome.",
+      "imageUrl": "https://images.unsplash.com/photo-1519879110616-349b57f8cd11?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjb2xvc3NldW18ZW58MHx8fHwxNzYxMjkzOTIzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "colosseum"
+    },
+    {
+      "id": "hotel-new-york",
+      "description": "A modern hotel room with a view of New York City.",
+      "imageUrl": "https://images.unsplash.com/photo-1541423408854-5df732b6f6d1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjaXR5JTIwc2t5bGluZXxlbnwwfHx8fDE3NjEyMzcwMDF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "city skyline"
+    },
+    {
+      "id": "tour-canyon",
+      "description": "A helicopter tour over the Grand Canyon.",
+      "imageUrl": "https://images.unsplash.com/photo-1531694611353-d4758f86fa6d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxncmFuZCUyMGNhbnlvbnxlbnwwfHx8fDE3NjEyOTM5MjR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "grand canyon"
+    },
+    {
+      "id": "package-safari",
+      "description": "An African safari adventure.",
+      "imageUrl": "https://images.unsplash.com/photo-1674787657711-e8e84fc89c19?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxzYWZhcmklMjB3aWxkbGlmZXxlbnwwfHx8fDE3NjEyOTM5MjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "safari wildlife"
+    },
+    {
+      "id": "user-avatar-1",
+      "description": "User avatar.",
+      "imageUrl": "https://images.unsplash.com/photo-1540569014015-19a7be504e3a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjEyMjc5NjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "user-avatar-2",
+      "description": "User avatar.",
+      "imageUrl": "https://images.unsplash.com/photo-1600180758890-6b94519a8ba6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjEyMjc5NjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "user-avatar-3",
+      "description": "User avatar.",
+      "imageUrl": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjEyMjc5NjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "confirmation",
+      "description": "Person looking at a map.",
+      "imageUrl": "https://images.unsplash.com/photo-1552166211-d3059c93dec8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxtYXAlMjB0cmF2ZWx8ZW58MHx8fHwxNzYxMjkzOTI0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "map travel"
+    }
+  ]
 }

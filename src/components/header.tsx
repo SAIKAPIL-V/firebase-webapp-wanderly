@@ -18,6 +18,7 @@ import {
   User,
   LogOut,
   LayoutDashboard,
+  Home,
 } from 'lucide-react';
 import { WanderlyIcon } from './icons';
 import {
@@ -37,6 +38,7 @@ import { signOut } from 'firebase/auth';
 import { useRouter } from 'next/navigation';
 
 const navLinks = [
+  { href: '/home', label: 'Home', icon: Home },
   { href: '/search', label: 'Search', icon: Search },
   { href: '/packages', label: 'Packages', icon: Package },
   { href: '/hotels', label: 'Hotels', icon: Hotel },
@@ -105,20 +107,20 @@ export function Header() {
                 <span>Wanderly</span>
               </SheetClose>
             </Link>
-            <nav className="flex flex-col gap-2">{renderNavLinks(true)}</nav>
+            <nav className="flex flex-col gap-2">{isLoggedIn && renderNavLinks(true)}</nav>
           </SheetContent>
         </Sheet>
         <div className="hidden md:flex items-center gap-6">
           <Link
-            href="/"
+            href={isLoggedIn ? "/home" : "/"}
             className="flex items-center gap-2 text-lg font-bold font-headline"
           >
             <WanderlyIcon className="h-6 w-6 text-primary" />
             <span>Wanderly</span>
           </Link>
-          <nav className="flex items-center gap-2">
+          {isLoggedIn && <nav className="flex items-center gap-2">
             {renderNavLinks(false)}
-          </nav>
+          </nav>}
         </div>
 
         <div className="flex flex-1 items-center justify-end gap-4">
@@ -164,9 +166,11 @@ export function Header() {
               </DropdownMenuContent>
             </DropdownMenu>
           ) : (
+            pathname !== '/' && (
             <Button asChild>
-              <Link href="/login">Login</Link>
+              <Link href="/">Login</Link>
             </Button>
+            )
           )}
         </div>
       </div>

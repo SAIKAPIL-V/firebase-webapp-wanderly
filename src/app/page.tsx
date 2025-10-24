@@ -1,110 +1,125 @@
-import Image from 'next/image';
-import { Button } from '@/components/ui/button';
-import { Card, CardContent } from '@/components/ui/card';
-import { Input } from '@/components/ui/input';
-import {
-  Calendar as CalendarIcon,
-  MapPin,
-  Users,
-  Search,
-} from 'lucide-react';
-import { listings } from '@/lib/dummy-data';
-import { ListingCard } from '@/components/listing-card';
-import { placeholderImages } from '@/lib/placeholder-images';
-import Link from 'next/link';
+'use client';
 
-export default function Home() {
-  const heroImage = placeholderImages.find((img) => img.id === 'hero');
+import Link from 'next/link';
+import { Button } from '@/components/ui/button';
+import {
+  Card,
+  CardContent,
+  CardDescription,
+  CardHeader,
+  CardTitle,
+} from '@/components/ui/card';
+import { Input } from '@/components/ui/input';
+import { Label } from '@/components/ui/label';
+import { WanderlyIcon } from '@/components/icons';
+import { Separator } from '@/components/ui/separator';
+import { useAuth } from '@/firebase';
+import { useRouter } from 'next/navigation';
+import { useState, useEffect } from 'react';
+import { GoogleAuthProvider, signInWithPopup, signInWithEmailAndPassword } from 'firebase/auth';
+import { useUser } from '@/firebase';
+
+function GoogleIcon() {
+    return (
+        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 48 48">
+            <path fill="#FFC107" d="M43.611,20.083H42V20H24v8h11.303c-1.649,4.657-6.08,8-11.303,8c-6.627,0-12-5.373-12-12c0-6.627,5.373-12,12-12c3.059,0,5.842,1.154,7.961,3.039l5.657-5.657C34.046,6.053,29.268,4,24,4C12.955,4,4,12.955,4,24c0,11.045,8.955,20,20,20c11.045,0,20-8.955,20-20C44,22.659,43.862,21.35,43.611,20.083z"/>
+            <path fill="#FF3D00" d="M6.306,14.691l6.571,4.819C14.655,15.108,18.961,12,24,12c3.059,0,5.842,1.154,7.961,3.039l5.657-5.657C34.046,6.053,29.268,4,24,4C16.318,4,9.656,8.337,6.306,14.691z"/>
+            <path fill="#4CAF50" d="M24,44c5.166,0,9.86-1.977,13.409-5.192l-6.19-5.238C29.211,35.091,26.715,36,24,36c-5.222,0-9.619-3.317-11.283-7.946l-6.522,5.025C9.505,39.556,16.227,44,24,44z"/>
+            <path fill="#1976D2" d="M43.611,20.083H42V20H24v8h11.303c-0.792,2.237-2.231,4.166-4.087,5.574l6.19,5.238C42.012,36.426,44,30.638,44,24C44,22.659,43.862,21.35,43.611,20.083z"/>
+        </svg>
+    )
+}
+
+export default function LoginPage() {
+  const auth = useAuth();
+  const router = useRouter();
+  const { user } = useUser();
+  const [email, setEmail] = useState('');
+  const [password, setPassword] = useState('');
+  const [error, setError] = useState<string | null>(null);
+
+  useEffect(() => {
+    if (user) {
+      router.push('/home');
+    }
+  }, [user, router]);
+
+  const handleGoogleSignIn = async () => {
+    const provider = new GoogleAuthProvider();
+    try {
+      await signInWithPopup(auth, provider);
+      router.push('/home');
+    } catch (error: any) {
+      setError(error.message);
+      console.error("Error signing in with Google: ", error);
+    }
+  };
+
+  const handleEmailLogin = async (e: React.FormEvent) => {
+    e.preventDefault();
+    setError(null);
+    try {
+      await signInWithEmailAndPassword(auth, email, password);
+      router.push('/home');
+    } catch (error: any) {
+      setError(error.message);
+      console.error("Error signing in with email and password: ", error);
+    }
+  };
+
 
   return (
-    <div className="flex flex-col min-h-dvh">
-      <section className="relative w-full h-[60vh] md:h-[70vh] flex items-center justify-center text-center text-white">
-        {heroImage && (
-          <Image
-            src={heroImage.imageUrl}
-            alt={heroImage.description}
-            fill
-            className="object-cover"
-            priority
-            data-ai-hint={heroImage.imageHint}
-          />
-        )}
-        <div className="absolute inset-0 bg-black/50" />
-        <div className="relative z-10 px-4 md:px-6">
-          <h1 className="text-4xl md:text-6xl font-headline font-bold tracking-tighter">
-            Find Your Next Adventure
-          </h1>
-          <p className="mt-4 max-w-2xl mx-auto text-lg md:text-xl text-primary-foreground/90">
-            Discover and book unique tours, hotels, and packages around the
-            world.
-          </p>
-
-          <Card className="mt-8 max-w-4xl mx-auto p-4 md:p-6 bg-background/90 backdrop-blur-sm">
-            <CardContent className="p-0">
-              <form className="grid grid-cols-1 md:grid-cols-12 gap-4 items-end">
-                <div className="md:col-span-4 space-y-2">
-                  <label htmlFor="destination" className="text-sm font-medium text-left text-foreground">
-                    Destination
-                  </label>
-                  <div className="relative">
-                    <MapPin className="absolute left-3 top-1/2 -translate-y-1/2 h-5 w-5 text-muted-foreground" />
-                    <Input id="destination" placeholder="e.g., Paris, France" className="pl-10" />
-                  </div>
-                </div>
-                <div className="md:col-span-3 space-y-2">
-                  <label htmlFor="date" className="text-sm font-medium text-left text-foreground">
-                    Date
-                  </label>
-                  <div className="relative">
-                    <CalendarIcon className="absolute left-3 top-1/2 -translate-y-1/2 h-5 w-5 text-muted-foreground" />
-                    <Input id="date" placeholder="Select your dates" className="pl-10" />
-                  </div>
-                </div>
-                <div className="md:col-span-3 space-y-2">
-                  <label htmlFor="guests" className="text-sm font-medium text-left text-foreground">
-                    Guests
-                  </label>
-                  <div className="relative">
-                    <Users className="absolute left-3 top-1/2 -translate-y-1/2 h-5 w-5 text-muted-foreground" />
-                    <Input id="guests" type="number" placeholder="2" className="pl-10" />
-                  </div>
-                </div>
-                <div className="md:col-span-2">
-                  <Button asChild type="submit" className="w-full">
-                    <Link href="/search">
-                      <Search className="mr-2 h-4 w-4" />
-                      Search
-                    </Link>
-                  </Button>
-                </div>
-              </form>
-            </CardContent>
-          </Card>
-        </div>
-      </section>
-
-      <section className="py-12 md:py-20 bg-background">
-        <div className="container mx-auto px-4 md:px-6">
-          <div className="text-center">
-            <h2 className="text-3xl md:text-4xl font-headline font-bold">
-              Featured Listings
-            </h2>
-            <p className="mt-2 text-muted-foreground md:text-lg">
-              Explore our hand-picked selection of top-rated tours and stays.
-            </p>
+    <div className="flex items-center justify-center min-h-[calc(100vh-8rem)] py-12 px-4">
+      <Card className="w-full max-w-sm">
+        <CardHeader className="text-center">
+            <div className="flex justify-center mb-4">
+                <WanderlyIcon className="h-10 w-10 text-primary" />
+            </div>
+          <CardTitle className="text-2xl font-headline">Welcome back</CardTitle>
+          <CardDescription>
+            Enter your email below to log in to your account.
+          </CardDescription>
+        </CardHeader>
+        <CardContent className="grid gap-4">
+          <Button variant="outline" className="w-full" onClick={handleGoogleSignIn}>
+            <GoogleIcon />
+            <span className="ml-2">Login with Google</span>
+          </Button>
+          <div className="relative">
+            <div className="absolute inset-0 flex items-center">
+                <span className="w-full border-t" />
+            </div>
+            <div className="relative flex justify-center text-xs uppercase">
+                <span className="bg-background px-2 text-muted-foreground">Or continue with</span>
+            </div>
           </div>
-          <div className="mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 md:gap-8">
-            {listings.slice(0, 8).map((listing) => (
-              <ListingCard key={listing.id} listing={listing} />
-            ))}
-          </div>
-          <div className="mt-12 text-center">
-            <Button asChild size="lg">
-              <Link href="/search">Explore More</Link>
+          <form onSubmit={handleEmailLogin} className="grid gap-4">
+            <div className="grid gap-2">
+              <Label htmlFor="email">Email</Label>
+              <Input id="email" type="email" placeholder="m@example.com" required value={email} onChange={(e) => setEmail(e.target.value)} />
+            </div>
+            <div className="grid gap-2">
+              <div className="flex items-center">
+                <Label htmlFor="password">Password</Label>
+                <Link href="#" className="ml-auto inline-block text-sm underline">
+                  Forgot your password?
+                </Link>
+              </div>
+              <Input id="password" type="password" required value={password} onChange={(e) => setPassword(e.target.value)} />
+            </div>
+            {error && <p className="text-sm text-destructive">{error}</p>}
+            <Button type="submit" className="w-full">
+              Login
             </Button>
-          </div>
+          </form>
+        </CardContent>
+        <div className="mt-4 text-center text-sm pb-6">
+          Don't have an account?{' '}
+          <Link href="/signup" className="underline">
+            Sign up
+          </Link>
         </div>
-      </section>
+      </Card>
     </div>
   );
 }

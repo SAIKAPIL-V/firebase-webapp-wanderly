@@ -25,6 +25,8 @@ import { Calendar } from '@/components/ui/calendar';
 import { Star, MapPin, Users, CheckCircle, CalendarDays } from 'lucide-react';
 import { formatPrice } from '@/lib/utils';
 import type { Review } from '@/lib/types';
+import { Label } from '@/components/ui/label';
+
 
 function Rating({ rating, count }: { rating: number; count: number }) {
   return (
@@ -79,7 +81,7 @@ export default function ListingDetailPage({ params }: { params: { id: string } }
   }
   
   const dailyPrice = listing.basePrice;
-  const serviceFee = 35;
+  const serviceFee = 2800;
   const taxes = dailyPrice * 0.1;
   const totalPrice = dailyPrice + serviceFee + taxes;
 

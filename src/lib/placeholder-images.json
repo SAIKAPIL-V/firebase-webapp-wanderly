@@ -101,6 +101,42 @@
       "description": "Person looking at a map.",
       "imageUrl": "https://images.unsplash.com/photo-1552166211-d3059c93dec8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxtYXAlMjB0cmF2ZWx8ZW58MHx8fHwxNzYxMjkzOTI0fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "map travel"
+    },
+    {
+      "id": "tour-tajmahal",
+      "description": "The Taj Mahal in Agra.",
+      "imageUrl": "https://images.unsplash.com/photo-1564507592333-c60657eea523?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx0YWolMjBtYWhhbHxlbnwwfHx8fDE3NjM0MzkzODZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "taj mahal"
+    },
+    {
+      "id": "tour-tajmahal-2",
+      "description": "Agra Fort in India.",
+      "imageUrl": "https://images.unsplash.com/photo-1600195544116-75f639434193?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhZ3JhJTIwZm9ydHxlbnwwfHx8fDE3NjM0Mzk0MDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "agra fort"
+    },
+    {
+      "id": "tour-jaipur",
+      "description": "Hawa Mahal in Jaipur.",
+      "imageUrl": "https://images.unsplash.com/photo-1617158782391-583c006503c1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxoYXdhJTIwbWFoYWx8ZW58MHx8fHwxNzYzNDM5NDMxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hawa mahal"
+    },
+    {
+      "id": "tour-jaipur-2",
+      "description": "Amber Fort in Jaipur.",
+      "imageUrl": "https://images.unsplash.com/photo-1626210339962-43b55a305988?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhbWJlciUyMGZvcnR8ZW58MHx8fHwxNzYzNDM5NDQ3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "amber fort"
+    },
+    {
+      "id": "package-kerala",
+      "description": "Kerala backwaters houseboat.",
+      "imageUrl": "https://images.unsplash.com/photo-1602216056096-3b404029a51e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxrZXJhbGElMjBiYWNrd2F0ZXJzfGVufDB8fHx8MTc2MzQzOTQ4NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "kerala backwaters"
+    },
+    {
+      "id": "package-kerala-2",
+      "description": "Tea plantations in Munnar, Kerala.",
+      "imageUrl": "https://images.unsplash.com/photo-1593361668953-290c3c721a7a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtdW5uYXIlMjB0ZWElMjBwbGFudGF0aW9ufGVufDB8fHx8MTc2MzQzOTUwNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "tea plantation"
     }
   ]
 }

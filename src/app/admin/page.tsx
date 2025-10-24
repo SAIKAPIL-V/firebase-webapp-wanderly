@@ -36,6 +36,7 @@ import {
 } from '@/components/ui/table';
 import { Badge } from '@/components/ui/badge';
 import { bookings, listings } from '@/lib/dummy-data';
+import { formatPrice } from '@/lib/utils';
 
 const menuItems = [
   { icon: LayoutGrid, label: 'Dashboard', href: '#' },
@@ -123,7 +124,7 @@ export default function AdminPage() {
                           </Badge>
                         </TableCell>
                         <TableCell className="text-right">
-                          ${booking.priceTotal.toFixed(2)}
+                          {formatPrice(booking.priceTotal)}
                         </TableCell>
                       </TableRow>
                     );

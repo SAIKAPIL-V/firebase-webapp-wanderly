@@ -15,7 +15,7 @@ export default function BookingPage({ params }: { params: { id: string } }) {
   }
   
   const dailyPrice = listing.basePrice;
-  const serviceFee = 35;
+  const serviceFee = 2800; // Approx 35 USD in INR
   const taxes = dailyPrice * 0.1;
   const totalPrice = dailyPrice + serviceFee + taxes;
 
@@ -73,7 +73,7 @@ export default function BookingPage({ params }: { params: { id: string } }) {
                         </div>
                         <Separator className="my-4"/>
                         <div className="flex justify-between font-bold text-lg">
-                            <span>Total (USD)</span>
+                            <span>Total (INR)</span>
                             <span>{formatPrice(totalPrice)}</span>
                         </div>
                     </CardContent>

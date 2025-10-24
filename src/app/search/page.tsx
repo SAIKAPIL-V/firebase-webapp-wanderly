@@ -12,14 +12,39 @@ import { Slider } from '@/components/ui/slider';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Separator } from '@/components/ui/separator';
+import {
+  Select,
+  SelectContent,
+  SelectItem,
+  SelectTrigger,
+  SelectValue,
+} from "@/components/ui/select"
+
 
 function Filters() {
+  const countries = Array.from(new Set(listings.map(l => l.location.split(', ')[1])));
+
   return (
     <Card>
       <CardHeader>
         <CardTitle className="font-headline">Filters</CardTitle>
       </CardHeader>
       <CardContent className="space-y-6">
+        <div className="space-y-3">
+          <h4 className="font-semibold">Country</h4>
+          <Select>
+            <SelectTrigger className="w-full">
+              <SelectValue placeholder="All Countries" />
+            </SelectTrigger>
+            <SelectContent>
+              <SelectItem value="all">All Countries</SelectItem>
+              {countries.map(country => (
+                <SelectItem key={country} value={country.toLowerCase()}>{country}</SelectItem>
+              ))}
+            </SelectContent>
+          </Select>
+        </div>
+        <Separator />
         <div className="space-y-3">
           <h4 className="font-semibold">Listing Type</h4>
           <div className="flex items-center space-x-2">
@@ -38,10 +63,10 @@ function Filters() {
         <Separator />
         <div className="space-y-4">
           <h4 className="font-semibold">Price Range</h4>
-          <Slider defaultValue={[250]} max={1000} step={10} />
+          <Slider defaultValue={[25000]} max={300000} step={1000} />
           <div className="flex justify-between text-sm text-muted-foreground">
-            <span>$0</span>
-            <span>$1000+</span>
+            <span>₹0</span>
+            <span>₹300000+</span>
           </div>
         </div>
         <Separator />

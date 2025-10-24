@@ -233,6 +233,258 @@
       "description": "The tranquil spa at The Ritz-Carlton, Kyoto.",
       "imageUrl": "https://www.discoverkyoto.com/wp-content/uploads/2023/04/ritz-carlton-kyoto-the-ritz-carlton-spa-pool-2000x1250-1.jpg",
       "imageHint": "hotel spa"
+    },
+    {
+      "id": "hotel-four-seasons-paris",
+      "description": "Luxurious suite at Four Seasons George V.",
+      "imageUrl": "https://www.fourseasons.com/alt/img-opt/~70.1530.0,0000-0,0000-1600,0000-900,0000/publish/content/dam/fourseasons/images/web/PAR/PAR_1471_original.jpg",
+      "imageHint": "luxury suite"
+    },
+    {
+      "id": "hotel-four-seasons-paris-2",
+      "description": "The grand entrance of the hotel.",
+      "imageUrl": "https://image-tc.galaxy.tf/wijpeg-9fo4k4tu9326m0x15gyf324jx/four-seasons-george-v-paris.jpg",
+      "imageHint": "hotel entrance"
+    },
+    {
+      "id": "hotel-four-seasons-paris-3",
+      "description": "Elegant dining room in the hotel.",
+      "imageUrl": "https://www.fourseasons.com/alt/img-opt/~70.1530.0,0000-0,0000-1600,0000-900,0000/publish/content/dam/fourseasons/images/web/PAR/PAR_1799_original.jpg",
+      "imageHint": "fine dining"
+    },
+    {
+      "id": "hotel-mandarin-rome",
+      "description": "Rooftop terrace with views of Rome.",
+      "imageUrl": "https://d3e1m60cq1m76d.cloudfront.net/wp-content/uploads/2023/04/MO-Rome-Rooftop.jpg",
+      "imageHint": "rooftop terrace"
+    },
+    {
+      "id": "hotel-mandarin-rome-2",
+      "description": "A stylishly appointed hotel room.",
+      "imageUrl": "https://photos.mandarinoriental.com/is/image/MandarinOriental/rome-deluxe-suite-01?wid=2048&hei=1365&fmt=jpeg&qlt=75,0&op_sharpen=0&resMode=sharp2&op_usm=1,1,5,0&iccEmbed=0&printRes=72&fit=crop",
+      "imageHint": "hotel room"
+    },
+    {
+      "id": "hotel-mandarin-rome-3",
+      "description": "The serene spa at Mandarin Oriental, Rome.",
+      "imageUrl": "https://www.hospitalitynet.org/image/153086968.jpg",
+      "imageHint": "hotel spa"
+    },
+    {
+      "id": "hotel-enchantment-sedona",
+      "description": "Enchantment Resort nestled in the red rocks of Sedona.",
+      "imageUrl": "https://www.enchantmentresort.com/wp-content/uploads/2022/01/enchantment-resort-m-1920x1080.jpg",
+      "imageHint": "resort mountains"
+    },
+    {
+      "id": "hotel-enchantment-sedona-2",
+      "description": "A private casita with a fireplace.",
+      "imageUrl": "https://www.enchantmentresort.com/wp-content/uploads/2021/07/Junior-Suite-King-Living-Room_1200x800.jpg",
+      "imageHint": "resort room"
+    },
+    {
+      "id": "hotel-enchantment-sedona-3",
+      "description": "The resort pool with stunning canyon views.",
+      "imageUrl": "https://www.enchantmentresort.com/wp-content/uploads/2022/05/main-pool-2.jpg",
+      "imageHint": "pool view"
+    },
+    {
+      "id": "hotel-four-seasons-serengeti",
+      "description": "An elephant by the hotel's watering hole.",
+      "imageUrl": "https://www.fourseasons.com/alt/img-opt/~70.1530.0,0000-0,0000-3000,0000-1687,0000/publish/content/dam/fourseasons/images/web/SSB/SSB_337_original.jpg",
+      "imageHint": "wildlife lodge"
+    },
+    {
+      "id": "hotel-four-seasons-serengeti-2",
+      "description": "Infinity pool overlooking the Serengeti plains.",
+      "imageUrl": "https://www.fourseasons.com/alt/img-opt/~70.1530.0,0000-0,0000-3000,0000-1687,0000/publish/content/dam/fourseasons/images/web/SSB/SSB_203_original.jpg",
+      "imageHint": "infinity pool"
+    },
+    {
+      "id": "hotel-four-seasons-serengeti-3",
+      "description": "A luxurious guest room with a private balcony.",
+      "imageUrl": "https://www.fourseasons.com/alt/img-opt/~70.1530.0,0000-0,0000-3000,0000-1687,0000/publish/content/dam/fourseasons/images/web/SSB/SSB_050_original.jpg",
+      "imageHint": "safari room"
+    },
+    {
+      "id": "hotel-plaza-nyc",
+      "description": "The Plaza Hotel in New York City.",
+      "imageUrl": "https://www.theplazany.com/wp-content/uploads/2022/06/the-plaza-hotel-exterior-at-dusk-2-2000x1200.jpg",
+      "imageHint": "plaza hotel"
+    },
+    {
+      "id": "hotel-plaza-nyc-2",
+      "description": "The opulent lobby of The Plaza.",
+      "imageUrl": "https://www.theplazany.com/wp-content/uploads/2022/05/lobby-at-the-plaza-new-york-2000x1333.jpg",
+      "imageHint": "luxury lobby"
+    },
+    {
+      "id": "hotel-plaza-nyc-3",
+      "description": "A luxurious suite in The Plaza.",
+      "imageUrl": "https://www.theplazany.com/wp-content/uploads/2021/04/the-plaza-legacy-suite-e-2000x1333.jpg",
+      "imageHint": "luxury suite"
+    },
+    {
+      "id": "hotel-savoy-london",
+      "description": "The Savoy Hotel entrance in London.",
+      "imageUrl": "https://www.travelandleisure.com/thmb/w8pYcOo_2_Lwt2w31e6yB2f9J0g=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/savoy-london-england-UKHOTEL0223-3b607ed829634d588523b10b3707b665.jpg",
+      "imageHint": "london hotel"
+    },
+    {
+      "id": "hotel-savoy-london-2",
+      "description": "The American Bar at The Savoy.",
+      "imageUrl": "https://www.thesavoylondon.com/wp-content/uploads/2021/04/savoy-american-bar-2-2000x1333.jpg",
+      "imageHint": "classic bar"
+    },
+    {
+      "id": "hotel-savoy-london-3",
+      "description": "A suite overlooking the River Thames.",
+      "imageUrl": "https://www.thesavoylondon.com/wp-content/uploads/2022/02/savoy-personality-suite-bowie-bedroom-2000x1333.jpg",
+      "imageHint": "river view"
+    },
+    {
+      "id": "hotel-park-hyatt-sydney",
+      "description": "Park Hyatt Sydney with Opera House view.",
+      "imageUrl": "https://assets.hyatt.com/content/dam/hyatt/hyattdam/images/2023/11/27/1545/SYDPH-P0963-Sydney-Opera-House-Rooftop-Pool-Hotel-Exterior-Day.jpg/SYDPH-P0963-Sydney-Opera-House-Rooftop-Pool-Hotel-Exterior-Day.16x9.jpg",
+      "imageHint": "opera house"
+    },
+    {
+      "id": "hotel-park-hyatt-sydney-2",
+      "description": "Rooftop pool and terrace.",
+      "imageUrl": "https://assets.hyatt.com/content/dam/hyatt/hyattdam/images/2023/11/27/1546/SYDPH-P1197-Rooftop-Pool-Day.jpg/SYDPH-P1197-Rooftop-Pool-Day.16x9.jpg",
+      "imageHint": "rooftop pool"
+    },
+    {
+      "id": "hotel-park-hyatt-sydney-3",
+      "description": "A modern suite with harbour views.",
+      "imageUrl": "https://assets.hyatt.com/content/dam/hyatt/hyattdam/images/2023/11/27/1545/SYDPH-P0612-Opera-Deluxe-Room.jpg/SYDPH-P0612-Opera-Deluxe-Room.16x9.jpg",
+      "imageHint": "harbour view"
+    },
+    {
+      "id": "hotel-burj-al-arab-dubai",
+      "description": "The iconic Burj Al Arab in Dubai.",
+      "imageUrl": "https://www.jumeirah.com/-/mediablock/jumeirah/hotels/dubai/burj-al-arab/hero/burj-al-arab-profile-hero-1.jpg",
+      "imageHint": "dubai hotel"
+    },
+    {
+      "id": "hotel-burj-al-arab-dubai-2",
+      "description": "The lavish interior atrium.",
+      "imageUrl": "https://www.jumeirah.com/-/mediablock/jumeirah/hotels/dubai/burj-al-arab/hero/burj-al-arab-atrium-hero-3.jpg",
+      "imageHint": "atrium interior"
+    },
+    {
+      "id": "hotel-burj-al-arab-dubai-3",
+      "description": "An opulent, two-story suite.",
+      "imageUrl": "https://www.jumeirah.com/-/mediablock/jumeirah/hotels/dubai/burj-al-arab/rooms-and-suites/deluxe-marina-suite/burj-al-arab-deluxe-marina-suite-bedroom-1.jpg",
+      "imageHint": "luxury suite"
+    },
+    {
+      "id": "hotel-gritti-venice",
+      "description": "The Gritti Palace on the Grand Canal, Venice.",
+      "imageUrl": "https://www.marriott.com/content/dam/marriott-digital/marriott-rewards/rewards-program/redemption/gritti-palace-venice-grand-canal-TRV-1070x544.jpeg",
+      "imageHint": "venice canal"
+    },
+    {
+      "id": "hotel-gritti-venice-2",
+      "description": "A suite with classic Venetian decor.",
+      "imageUrl": "https://cache.marriott.com/content/dam/marriott-hotels/vcegl/vcegl-serenissima-suite-5064-hor-clsc.jpg?output-quality=70&interpolation=inter-soft&downsize=2560px:*",
+      "imageHint": "venetian decor"
+    },
+    {
+      "id": "hotel-gritti-venice-3",
+      "description": "Dining on the canal-front terrace.",
+      "imageUrl": "https://cache.marriott.com/content/dam/marriott-hotels/vcegl/vcegl-club-del-doge-0005-hor-clsc.jpg?output-quality=70&interpolation=inter-soft&downsize=2560px:*",
+      "imageHint": "canal dining"
+    },
+    {
+      "id": "hotel-katikies-santorini",
+      "description": "Katikies Hotel in Oia, Santorini.",
+      "imageUrl": "https://www.katikies.com/wp-content/uploads/2018/01/katikies-hotel-oia-santorini-senior-suite-outdoor-jacuzzi.jpg",
+      "imageHint": "santorini hotel"
+    },
+    {
+      "id": "hotel-katikies-santorini-2",
+      "description": "An infinity pool overlooking the caldera.",
+      "imageUrl": "https://www.katikies.com/wp-content/uploads/2018/01/katikies-hotel-oia-santorini-master-suite-private-pool.jpg",
+      "imageHint": "caldera view"
+    },
+    {
+      "id": "hotel-katikies-santorini-3",
+      "description": "A minimalist cave-style room.",
+      "imageUrl": "https://www.katikies.com/wp-content/uploads/2018/01/katikies-hotel-oia-santorini-honeymoon-suite-bedroom.jpg",
+      "imageHint": "cave room"
+    },
+    {
+      "id": "hotel-copacabana-rio",
+      "description": "The Copacabana Palace in Rio de Janeiro.",
+      "imageUrl": "https://media.belmond.com/filter/l/1600/400/var/dam/39d/a8b/39da8bd539f428c0356c321d4df71822.jpg",
+      "imageHint": "rio hotel"
+    },
+    {
+      "id": "hotel-copacabana-rio-2",
+      "description": "The iconic swimming pool.",
+      "imageUrl": "https://media.belmond.com/filter/l/1600/400/var/dam/d12/a5c/d12a5c1064d852a41d9e29f8f4a350a4.jpg",
+      "imageHint": "hotel pool"
+    },
+    {
+      "id": "hotel-copacabana-rio-3",
+      "description": "A room with a view of Copacabana Beach.",
+      "imageUrl": "https://media.belmond.com/filter/l/1600/400/var/dam/592/5aa/5925aadd565b9550b7194f41062f83d0.jpg",
+      "imageHint": "beach view"
+    },
+    {
+      "id": "hotel-marriott-mena-cairo",
+      "description": "Marriott Mena House with pyramid views.",
+      "imageUrl": "https://cache.marriott.com/content/dam/marriott-hotels/caimn/caimn-exterior-0048-hor-clsc.jpg",
+      "imageHint": "pyramid view"
+    },
+    {
+      "id": "hotel-marriott-mena-cairo-2",
+      "description": "A guest room with a balcony facing the pyramids.",
+      "imageUrl": "https://cache.marriott.com/content/dam/marriott-hotels/caimn/caimn-premier-0026-hor-clsc.jpg",
+      "imageHint": "pyramid room"
+    },
+    {
+      "id": "hotel-marriott-mena-cairo-3",
+      "description": "The hotel's lush gardens and pool.",
+      "imageUrl": "https://cache.marriott.com/content/dam/marriott-hotels/caimn/caimn-pool-0014-hor-clsc.jpg",
+      "imageHint": "hotel garden"
+    },
+    {
+      "id": "hotel-marina-bay-sands-sg",
+      "description": "Marina Bay Sands hotel in Singapore.",
+      "imageUrl": "https://www.marinabaysands.com/content/dam/singapore/marinabaysands/master/main/home/sg-visitors-guide/a-defining-feature-of-the-singapore-skyline-l.jpg",
+      "imageHint": "singapore skyline"
+    },
+    {
+      "id": "hotel-marina-bay-sands-sg-2",
+      "description": "The famous rooftop infinity pool.",
+      "imageUrl": "https://www.marinabaysands.com/content/dam/singapore/marinabaysands/master/main/home/most-instagrammable-spots-at-marina-bay-sands/infinity-pool-2-l.jpg",
+      "imageHint": "rooftop pool"
+    },
+    {
+      "id": "hotel-marina-bay-sands-sg-3",
+      "description": "A view of the Gardens by the Bay from a hotel room.",
+      "imageUrl": "https://www.marinabaysands.com/content/dam/singapore/marinabaysands/master/main/home/sg-visitors-guide/gardens-by-the-bay-l.jpg",
+      "imageHint": "garden view"
+    },
+    {
+      "id": "hotel-upper-house-hk",
+      "description": "The Upper House hotel in Hong Kong.",
+      "imageUrl": "https://www.thesuitelife.com.hk/wp-content/uploads/2018/10/The-Upper-House-Studio-70-Island-View-Room.jpg",
+      "imageHint": "hong kong"
+    },
+    {
+      "id": "hotel-upper-house-hk-2",
+      "description": "A room with panoramic city views.",
+      "imageUrl": "https://www.thesuitelife.com.hk/wp-content/uploads/2018/10/The-Upper-House-Upper-Suite-Living-Room.jpg",
+      "imageHint": "city view"
+    },
+    {
+      "id": "hotel-upper-house-hk-3",
+      "description": "The Sky Lounge at the hotel.",
+      "imageUrl": "https://cdn.tatlerasia.com/tatlerasia/i/2021/09/03165203-the-upper-house-sky-lounge_cover_1500x1000.jpg",
+      "imageHint": "sky lounge"
     }
   ]
 }

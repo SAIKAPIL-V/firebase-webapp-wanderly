@@ -43,6 +43,12 @@
       "imageHint": "beach villa"
     },
     {
+      "id": "hotel-bali-3",
+      "description": "Serene spa setting in a Bali resort.",
+      "imageUrl": "https://images.unsplash.com/photo-1540555700478-4be289fbecef?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxiYWxpJTIwc3BhfGVufDB8fHx8MTc2MzQ0MjYwMXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "bali spa"
+    },
+    {
       "id": "package-alps",
       "description": "Skiing in the Swiss Alps.",
       "imageUrl": "https://www.mansfieldmtbuller.com.au/wp-content/uploads/sites/46/atdw-AU0031057-5743dd479462fd295bb07f76.jpg",
@@ -205,6 +211,12 @@
       "imageHint": "hotel pool"
     },
     {
+      "id": "hotel-oberoi-agra-3",
+      "description": "A suite with a view of the Taj Mahal.",
+      "imageUrl": "https://www.oberoihotels.com/-/media/oberoi-hotels/website-images/the-oberoi-amarvilas-agra/room-and-suites/new-premier-room-with-balcony/premier-room-with-balcony-2-2000x1125.jpg",
+      "imageHint": "hotel suite"
+    },
+    {
       "id": "hotel-ritz-kyoto",
       "description": "Serene interior of The Ritz-Carlton, Kyoto.",
       "imageUrl": "https://www.discoverkyoto.com/wp-content/uploads/2023/04/ritz-carlton-kyoto-the-ritz-carlton-suite-living-room-2000x1250-1.jpg",
@@ -215,6 +227,12 @@
       "description": "Hotel exterior along the Kamogawa river.",
       "imageUrl": "https://news.maxabout.com/wp-content/uploads/2019/04/Ritz-Carlton-Kyoto-2-1024x683.jpg",
       "imageHint": "hotel exterior"
+    },
+    {
+      "id": "hotel-ritz-kyoto-3",
+      "description": "The tranquil spa at The Ritz-Carlton, Kyoto.",
+      "imageUrl": "https://www.discoverkyoto.com/wp-content/uploads/2023/04/ritz-carlton-kyoto-the-ritz-carlton-spa-pool-2000x1250-1.jpg",
+      "imageHint": "hotel spa"
     }
   ]
 }

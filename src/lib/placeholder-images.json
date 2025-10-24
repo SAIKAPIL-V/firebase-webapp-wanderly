@@ -539,6 +539,60 @@
       "description": "A royal suite at Rambagh Palace.",
       "imageUrl": "https://www.tajhotels.com/content/dam/luxury/hotels/Rambagh-Palace-Jaipur/images/rooms-and-suites/Historical-Suite-Bedroom-1.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
       "imageHint": "royal suite"
+    },
+    {
+      "id": "hotel-itc-chola",
+      "description": "The grand exterior of ITC Grand Chola.",
+      "imageUrl": "https://www.itchotels.com/content/dam/itchotels/in/umbrella/itc/hotels/itcgrandchola-chennai/images/overview/head-in-the-clouds-desktop.png",
+      "imageHint": "grand hotel"
+    },
+    {
+      "id": "hotel-itc-chola-2",
+      "description": "One of the pools at ITC Grand Chola.",
+      "imageUrl": "https://www.itchotels.com/content/dam/itchotels/in/umbrella/itc/hotels/itcgrandchola-chennai/images/overview/plunge-into-the-pool-with-a-view-mobile.png",
+      "imageHint": "hotel pool"
+    },
+    {
+      "id": "hotel-itc-chola-3",
+      "description": "A luxurious Chola Suite bedroom.",
+      "imageUrl": "https://www.itchotels.com/content/dam/itchotels/in/umbrella/itc/hotels/itcgrandchola-chennai/images/rooms-and-suites/suites/chola-suite/chola-suite-bedroom.png",
+      "imageHint": "luxury suite"
+    },
+    {
+      "id": "hotel-lalitha-mahal",
+      "description": "The majestic Lalitha Mahal Palace Hotel in Mysore.",
+      "imageUrl": "https://www.incredibleservices.in/images/Lalitha-Mahal-Palace.jpeg",
+      "imageHint": "palace hotel"
+    },
+    {
+      "id": "hotel-lalitha-mahal-2",
+      "description": "An architectural marvel, Lalitha Mahal Palace.",
+      "imageUrl": "https://img.veenaworld.com/wp-content/uploads/2023/10/Lalitha-Mahal-Palace-Mysore-An-Architectural-Marvel.jpg",
+      "imageHint": "royal palace"
+    },
+    {
+      "id": "hotel-lalitha-mahal-3",
+      "description": "The grand interior of Lalitha Mahal.",
+      "imageUrl": "https://www.karnatakatourism.org/wp-content/uploads/2020/06/Lalitha-Mahal-Palace-Hotel.jpg",
+      "imageHint": "palace interior"
+    },
+    {
+      "id": "hotel-novotel-goa",
+      "description": "The vibrant poolside at Novotel Goa Candolim.",
+      "imageUrl": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/528343801.jpg?k=b4e339b67425e4c4149023023eabd31f50689b036573c50f8369324e93c12658&o=&hp=1",
+      "imageHint": "resort pool"
+    },
+    {
+      "id": "hotel-novotel-goa-2",
+      "description": "A modern and stylish guest room.",
+      "imageUrl": "https://www.ahstatic.com/photos/8863_ro_00_p_1024x768.jpg",
+      "imageHint": "hotel room"
+    },
+    {
+      "id": "hotel-novotel-goa-3",
+      "description": "The exterior of Novotel Goa Candolim.",
+      "imageUrl": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/528343997.jpg?k=3f4e156402281a8a25c117d3d25816c703a55b4122d2f2d96c1410aad1b28906&o=&hp=1",
+      "imageHint": "hotel exterior"
     }
   ]
 }

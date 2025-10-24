@@ -462,6 +462,48 @@ export const listings: Listing[] = [
     amenities: ['Mughal Gardens', 'Indoor & Outdoor Pools', 'Jiva Spa', 'Polo Bar', 'Vintage Car City Tours'],
     rating: 4.9,
     reviewsCount: 2800
+  },
+  {
+    id: '34',
+    title: 'Lalitha Mahal Palace Hotel',
+    type: 'hotel',
+    location: 'Mysore, India',
+    description: 'The second largest palace in Mysore, Lalitha Mahal offers an opulent stay with architecture inspired by St. Paul\'s Cathedral in London. Experience the grandeur of a bygone royal era.',
+    images: placeholderImages.filter(img => img.id.includes('lalitha-mahal')),
+    basePrice: 18000,
+    capacity: 2,
+    hostId: 'host27',
+    amenities: ['Heritage Property', 'Royal Ballroom', 'Swimming Pool', 'Billiards Room', 'Panoramic Views'],
+    rating: 4.6,
+    reviewsCount: 1200
+  },
+  {
+    id: '35',
+    title: 'ITC Grand Chola, a Luxury Collection Hotel',
+    type: 'hotel',
+    location: 'Chennai, India',
+    description: 'Inspired by the imperial Chola Dynasty, this majestic hotel is a modern palace in the heart of Chennai. It boasts grand architecture, luxurious interiors, and a host of world-class amenities.',
+    images: placeholderImages.filter(img => img.id.includes('itc-chola')),
+    basePrice: 15000,
+    capacity: 2,
+    hostId: 'host28',
+    amenities: ['10 F&B Outlets', 'Three Swimming Pools', 'Kaya Kalp Spa', 'LEED Platinum Certified', 'Butler Service'],
+    rating: 4.8,
+    reviewsCount: 4500
+  },
+  {
+    id: '36',
+    title: 'Novotel Goa Candolim',
+    type: 'hotel',
+    location: 'Goa, India',
+    description: 'Located in the vibrant heart of North Goa, close to Candolim Beach, this resort offers a perfect blend of relaxation and fun with family-friendly amenities and stylish modern rooms.',
+    images: placeholderImages.filter(img => img.id.includes('novotel-goa')),
+    basePrice: 9000,
+    capacity: 3,
+    hostId: 'host29',
+    amenities: ['Outdoor Pools', 'Kids Play Area', 'Fitness Center', 'Walking distance to beach', 'Sports Zone'],
+    rating: 4.5,
+    reviewsCount: 3200
   }
 ];
 

@@ -31,22 +31,22 @@
       "imageHint": "bamboo forest"
     },
     {
-      "id": "hotel-bali",
-      "description": "Luxury resort in Bali with an infinity pool.",
-      "imageUrl": "https://images.unsplash.com/photo-1582719508461-905c673771fd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxyZXNvcnQlMjBwb29sfGVufDB8fHx8MTc2MTI0MjUyNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "id": "hotel-mulia-bali",
+      "description": "The iconic Oasis Pool at Mulia Resort in Bali.",
+      "imageUrl": "https://www.themulia.com/d/muliaresortbali/media/PAGE_BANNER_IMAGES/Pool-Area.jpg",
       "imageHint": "resort pool"
     },
     {
-      "id": "hotel-bali-2",
-      "description": "Beachfront villa in Bali.",
-      "imageUrl": "https://images.unsplash.com/photo-1543489822-c49534f3271f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxiZWFjaCUyMHZpbGxhfGVufDB8fHx8MTc2MTI0ODgxNXww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "beach villa"
+      "id": "hotel-mulia-bali-2",
+      "description": "Beachfront view of Mulia Resort.",
+      "imageUrl": "https://www.kiwicollection.com/collections/2021/08/Mulia-Bali-The-Oasis-Pool-cabanas-1320x880.jpg",
+      "imageHint": "beach resort"
     },
     {
-      "id": "hotel-bali-3",
-      "description": "Serene spa setting in a Bali resort.",
-      "imageUrl": "https://images.unsplash.com/photo-1540555700478-4be289fbecef?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxiYWxpJTIwc3BhfGVufDB8fHx8MTc2MzQ0MjYwMXww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "bali spa"
+      "id": "hotel-mulia-bali-3",
+      "description": "Luxurious suite interior at Mulia Resort.",
+      "imageUrl": "https://www.themulia.com/d/muliaresortbali/media/GALLERY/Mulia-Resort/Royal-Suite/Royal-Suite-Bedroom-1.jpg",
+      "imageHint": "luxury suite"
     },
     {
       "id": "package-alps",
@@ -253,40 +253,40 @@
       "imageHint": "fine dining"
     },
     {
-      "id": "hotel-mandarin-rome",
-      "description": "Rooftop terrace with views of Rome.",
-      "imageUrl": "https://d3e1m60cq1m76d.cloudfront.net/wp-content/uploads/2023/04/MO-Rome-Rooftop.jpg",
-      "imageHint": "rooftop terrace"
+      "id": "hotel-russie-rome",
+      "description": "The secret garden at Hotel de Russie in Rome.",
+      "imageUrl": "https://www.roccofortehotels.com/media/27233/hotel-de-russie-secret-garden.jpg",
+      "imageHint": "secret garden"
     },
     {
-      "id": "hotel-mandarin-rome-2",
-      "description": "A stylishly appointed hotel room.",
-      "imageUrl": "https://photos.mandarinoriental.com/is/image/MandarinOriental/rome-deluxe-suite-01?wid=2048&hei=1365&fmt=jpeg&qlt=75,0&op_sharpen=0&resMode=sharp2&op_usm=1,1,5,0&iccEmbed=0&printRes=72&fit=crop",
-      "imageHint": "hotel room"
+      "id": "hotel-russie-rome-2",
+      "description": "A stylishly appointed suite.",
+      "imageUrl": "https://www.roccofortehotels.com/media/31163/vaselli-suite-living-room.jpg",
+      "imageHint": "hotel suite"
     },
     {
-      "id": "hotel-mandarin-rome-3",
-      "description": "The serene spa at Mandarin Oriental, Rome.",
-      "imageUrl": "https://www.hospitalitynet.org/image/153086968.jpg",
+      "id": "hotel-russie-rome-3",
+      "description": "The serene spa at Hotel de Russie.",
+      "imageUrl": "https://www.roccofortehotels.com/media/27263/de-russie-spa-hydropool.jpg",
       "imageHint": "hotel spa"
     },
     {
-      "id": "hotel-enchantment-sedona",
-      "description": "Enchantment Resort nestled in the red rocks of Sedona.",
-      "imageUrl": "https://www.enchantmentresort.com/wp-content/uploads/2022/01/enchantment-resort-m-1920x1080.jpg",
-      "imageHint": "resort mountains"
+      "id": "hotel-bellagio-vegas",
+      "description": "The iconic Fountains of Bellagio.",
+      "imageUrl": "https://bellagio.mgmresorts.com/content/dam/MGM/bellagio/hotel/bellagio-hotel-exterior-dusk-fountains.tif",
+      "imageHint": "fountain show"
     },
     {
-      "id": "hotel-enchantment-sedona-2",
-      "description": "A private casita with a fireplace.",
-      "imageUrl": "https://www.enchantmentresort.com/wp-content/uploads/2021/07/Junior-Suite-King-Living-Room_1200x800.jpg",
-      "imageHint": "resort room"
+      "id": "hotel-bellagio-vegas-2",
+      "description": "The Bellagio Conservatory & Botanical Garden.",
+      "imageUrl": "https://media.cntraveler.com/photos/5a78c18753e1a81232824367/16:9/w_2560%2Cc_limit/Bellagio-Conservatory-Botanical-Garden__2018_The-Atrium-at-the-Bellagio-2.jpg",
+      "imageHint": "botanical garden"
     },
     {
-      "id": "hotel-enchantment-sedona-3",
-      "description": "The resort pool with stunning canyon views.",
-      "imageUrl": "https://www.enchantmentresort.com/wp-content/uploads/2022/05/main-pool-2.jpg",
-      "imageHint": "pool view"
+      "id": "hotel-bellagio-vegas-3",
+      "description": "A guest room overlooking the Las Vegas strip.",
+      "imageUrl": "https://bellagio.mgmresorts.com/content/dam/MGM/bellagio/hotel/resort-king-room/bellagio-hotel-resort-king-room-purple.tif",
+      "imageHint": "city view"
     },
     {
       "id": "hotel-four-seasons-serengeti",

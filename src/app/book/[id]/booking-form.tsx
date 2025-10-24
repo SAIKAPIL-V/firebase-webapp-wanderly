@@ -7,6 +7,7 @@ import { useForm } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';
 import { z } from 'zod';
 import { handleBookingValidation } from './actions';
+import { sendEmail } from '@/ai/flows/send-email-flow';
 
 import { Button } from '@/components/ui/button';
 import {
@@ -27,7 +28,7 @@ import {
   CardTitle,
 } from '@/components/ui/card';
 import { Alert, AlertDescription, AlertTitle } from '@/components/ui/alert';
-import { CheckCircle, AlertCircle } from 'lucide-react';
+import { AlertCircle } from 'lucide-react';
 import { Popover, PopoverContent, PopoverTrigger } from '@/components/ui/popover';
 import { Calendar } from '@/components/ui/calendar';
 import { cn } from '@/lib/utils';
@@ -36,6 +37,7 @@ import { CalendarIcon } from 'lucide-react';
 import { useRouter } from 'next/navigation';
 import { BookingsContext } from '@/context/bookings-context';
 import type { Booking } from '@/lib/types';
+import { useUser } from '@/firebase';
 
 const bookingFormSchema = z.object({
   listingId: z.string(),
@@ -69,6 +71,7 @@ export function BookingForm({ listingId }: { listingId: string }) {
   const [state, formAction] = useActionState(handleBookingValidation, initialState);
   const router = useRouter();
   const { addBooking } = useContext(BookingsContext);
+  const { user } = useUser();
 
   const form = useForm<BookingFormValues>({
     resolver: zodResolver(bookingFormSchema),
@@ -88,7 +91,7 @@ export function BookingForm({ listingId }: { listingId: string }) {
       const newBooking: Omit<Booking, 'paymentIntentId'> = {
         id: `b${Date.now()}`,
         listingId: values.listingId,
-        userId: 'user123',
+        userId: user?.uid || 'user123',
         startDate: values.startDate.toISOString(),
         endDate: values.endDate.toISOString(),
         guests: values.guests,
@@ -97,9 +100,23 @@ export function BookingForm({ listingId }: { listingId: string }) {
         createdAt: new Date().toISOString(),
       };
       addBooking(newBooking as Booking);
+
+      if (user?.email) {
+        sendEmail({
+          to: user.email,
+          subject: 'Your Booking is Confirmed!',
+          body: `
+            <h1>Booking Confirmation</h1>
+            <p>Thank you for booking with Wanderly!</p>
+            <p>Your booking for listing ${newBooking.listingId} from ${format(new Date(newBooking.startDate), 'PPP')} to ${format(new Date(newBooking.endDate), 'PPP')} is confirmed.</p>
+            <p>Your booking ID is: <strong>${newBooking.id}</strong></p>
+          `,
+        });
+      }
+
       router.push(`/confirmation/${newBooking.id}`);
     }
-  }, [state, router, addBooking, getValues]);
+  }, [state, router, addBooking, getValues, user]);
 
   return (
     <>

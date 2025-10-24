@@ -17,6 +17,7 @@ import { useRouter } from 'next/navigation';
 import { useState, useEffect } from 'react';
 import { createUserWithEmailAndPassword, updateProfile } from 'firebase/auth';
 import { useUser } from '@/firebase';
+import { sendEmail } from '@/ai/flows/send-email-flow';
 
 export default function SignupPage() {
   const auth = useAuth();
@@ -40,6 +41,17 @@ export default function SignupPage() {
       const userCredential = await createUserWithEmailAndPassword(auth, email, password);
       if (userCredential.user) {
         await updateProfile(userCredential.user, { displayName: fullName });
+
+        // Send welcome email
+        await sendEmail({
+          to: email,
+          subject: 'Welcome to Wanderly!',
+          body: `
+            <h1>Welcome, ${fullName}!</h1>
+            <p>Thank you for signing up for Wanderly. We're excited to have you on board.</p>
+            <p>Start exploring your next adventure now!</p>
+          `,
+        });
       }
       router.push('/dashboard');
     } catch (error: any) {

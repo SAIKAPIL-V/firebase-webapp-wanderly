@@ -32,6 +32,9 @@ import { Avatar, AvatarFallback, AvatarImage } from './ui/avatar';
 import { placeholderImages } from '@/lib/placeholder-images';
 import { usePathname } from 'next/navigation';
 import { cn } from '@/lib/utils';
+import { useUser, useAuth } from '@/firebase';
+import { signOut } from 'firebase/auth';
+import { useRouter } from 'next/navigation';
 
 const navLinks = [
   { href: '/search', label: 'Search', icon: Search },
@@ -43,10 +46,18 @@ const navLinks = [
 
 export function Header() {
   const pathname = usePathname();
-  const userAvatar = placeholderImages.find((img) => img.id === 'user-avatar-1');
+  const { user, isUserLoading } = useUser();
+  const auth = useAuth();
+  const router = useRouter();
 
-  // A mock check for user login state
-  const isLoggedIn = true;
+  const handleLogout = async () => {
+    await signOut(auth);
+    router.push('/');
+  };
+
+  const userAvatar = user?.photoURL || placeholderImages.find((img) => img.id === 'user-avatar-1')?.imageUrl;
+  
+  const isLoggedIn = !!user;
 
   const renderNavLinks = (isMobile: boolean) =>
     navLinks.map((link) => {
@@ -111,24 +122,24 @@ export function Header() {
         </div>
 
         <div className="flex flex-1 items-center justify-end gap-4">
-          {isLoggedIn ? (
+          {isUserLoading ? null : isLoggedIn ? (
             <DropdownMenu>
               <DropdownMenuTrigger asChild>
                 <Button variant="ghost" className="relative h-9 w-9 rounded-full">
                   <Avatar className="h-9 w-9">
                     {userAvatar && (
-                        <AvatarImage src={userAvatar.imageUrl} alt="User Avatar" />
+                        <AvatarImage src={userAvatar} alt={user.displayName || "User Avatar"} />
                     )}
-                    <AvatarFallback>U</AvatarFallback>
+                    <AvatarFallback>{user.displayName?.charAt(0) || user.email?.charAt(0) || 'U'}</AvatarFallback>
                   </Avatar>
                 </Button>
               </DropdownMenuTrigger>
               <DropdownMenuContent className="w-56" align="end" forceMount>
                 <DropdownMenuLabel className="font-normal">
                   <div className="flex flex-col space-y-1">
-                    <p className="text-sm font-medium leading-none">User</p>
+                    <p className="text-sm font-medium leading-none">{user.displayName || 'User'}</p>
                     <p className="text-xs leading-none text-muted-foreground">
-                      user@example.com
+                      {user.email}
                     </p>
                   </div>
                 </DropdownMenuLabel>
@@ -146,7 +157,7 @@ export function Header() {
                     </Link>
                 </DropdownMenuItem>
                 <DropdownMenuSeparator />
-                <DropdownMenuItem>
+                <DropdownMenuItem onClick={handleLogout}>
                   <LogOut className="mr-2 h-4 w-4" />
                   <span>Log out</span>
                 </DropdownMenuItem>

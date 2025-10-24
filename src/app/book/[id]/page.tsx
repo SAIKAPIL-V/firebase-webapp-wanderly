@@ -18,6 +18,7 @@ export default function BookingPage({ params }: { params: { id: string } }) {
   const serviceFee = 2800; // Approx 35 USD in INR
   const taxes = displayPrice * 0.1;
   const totalPrice = displayPrice + serviceFee + taxes;
+  const isPerPerson = listing.type === 'tour' || listing.type === 'package';
 
   return (
     <div className="container mx-auto max-w-6xl px-4 md:px-6 py-12">
@@ -62,7 +63,7 @@ export default function BookingPage({ params }: { params: { id: string } }) {
                          </p>
                          <div className="space-y-2 text-sm">
                             <div className="flex justify-between">
-                                <span className="text-muted-foreground">{formatPrice(displayPrice)} x 1 {listing.type === 'hotel' ? 'night' : 'person'}</span>
+                                <span className="text-muted-foreground">{formatPrice(displayPrice)} x 1 {isPerPerson ? 'person' : 'night'}</span>
                                 <span>{formatPrice(displayPrice)}</span>
                             </div>
                             <div className="flex justify-between">

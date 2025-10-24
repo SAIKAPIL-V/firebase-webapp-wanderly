@@ -132,7 +132,7 @@ export function BookingForm({ listingId }: { listingId: string }) {
                                         mode="single"
                                         selected={field.value}
                                         onSelect={field.onChange}
-                                        disabled={(date) => date < new Date() || date < new Date("1900-01-01")}
+                                        disabled={(date) => date < new Date(new Date().setHours(0, 0, 0, 0))}
                                         initialFocus
                                     />
                                     </PopoverContent>
@@ -171,7 +171,7 @@ export function BookingForm({ listingId }: { listingId: string }) {
                                         mode="single"
                                         selected={field.value}
                                         onSelect={field.onChange}
-                                        disabled={(date) => date < new Date() || date < new Date("1900-01-01")}
+                                        disabled={(date) => date < new Date(new Date().setHours(0, 0, 0, 0))}
                                         initialFocus
                                     />
                                     </PopoverContent>
@@ -188,7 +188,7 @@ export function BookingForm({ listingId }: { listingId: string }) {
                             <FormItem>
                                 <FormLabel>Number of Guests</FormLabel>
                                 <FormControl>
-                                    <Input type="number" placeholder="2" {...field} />
+                                    <Input type="number" min="1" placeholder="2" {...field} />
                                 </FormControl>
                                 <FormMessage />
                             </FormItem>

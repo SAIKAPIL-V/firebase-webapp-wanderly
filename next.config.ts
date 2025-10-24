@@ -59,19 +59,9 @@ const nextConfig: NextConfig = {
       { hostname: 'www.enjoyrome.com' },
       { hostname: 'image.kesari.in' },
       { hostname: 'www.oyorooms.com' },
-      { hostname: 'www.fourseasons.com' },
-      { hostname: 'www.roccofortehotels.com' },
-      { hostname: 'www.discoverkyoto.com' },
-      { hostname: 'www.oberoihotels.com' },
-      { hostname: 'www.themulia.com' },
-      { hostname: 'www.theplazany.com' },
-      { hostname: 'www.thesavoylondon.com' },
       { hostname: '**.com' },
       { hostname: '**.in' },
-      { hostname: '**.org' },
-      { hostname: '**.net' },
-      { hostname: '**.co.uk' },
-      { hostname: '**.io' }
+      { hostname: '**.org' }
     ],
   },
   devIndicators: {

@@ -45,7 +45,7 @@
     {
       "id": "package-alps",
       "description": "Skiing in the Swiss Alps.",
-      "imageUrl": "https://images.unsplash.com/photo-1737921570562-fc123331fa4e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxza2lpbmclMjBhbHBzfGVufDB8fHx8MTc2MTI5MzkyM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://www.mansfieldmtbuller.com.au/wp-content/uploads/sites/46/atdw-AU0031057-5743dd479462fd295bb07f76.jpg",
       "imageHint": "skiing alps"
     },
     {
@@ -57,14 +57,8 @@
     {
       "id": "tour-rome",
       "description": "The Colosseum in Rome.",
-      "imageUrl": "https://images.unsplash.com/photo-1519879110616-349b57f8cd11?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjb2xvc3NldW18ZW58MHx8fHwxNzYxMjkzOTIzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://www.enjoyrome.com/ownimage/2017222151447.jpg",
       "imageHint": "colosseum"
-    },
-    {
-      "id": "hotel-new-york",
-      "description": "A modern hotel room with a view of New York City.",
-      "imageUrl": "https://images.unsplash.com/photo-1541423408854-5df732b6f6d1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjaXR5JTIwc2t5bGluZXxlbnwwfHx8fDE3NjEyMzcwMDF8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "city skyline"
     },
     {
       "id": "tour-canyon",
@@ -116,8 +110,8 @@
     },
     {
       "id": "tour-jaipur",
-      "description": "Hawa Mahal in Jaipur.",
-      "imageUrl": "https://images.unsplash.com/photo-1617158782391-583c006503c1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxoYXdhJTIwbWFoYWx8ZW58MHx8fHwxNzYzNDM5NDMxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "description": "Hawa Mahal in Jaipur, the Pink City.",
+      "imageUrl": "https://www.theindianwire.com/wp-content/uploads/2017/05/Pink-city.jpg",
       "imageHint": "hawa mahal"
     },
     {
@@ -129,7 +123,7 @@
     {
       "id": "package-kerala",
       "description": "Kerala backwaters houseboat.",
-      "imageUrl": "https://images.unsplash.com/photo-1602216056096-3b404029a51e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxrZXJhbGElMjBiYWNrd2F0ZXJzfGVufDB8fHx8MTc2MzQzOTQ4NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://img.freepik.com/free-photo/houseboat-kerala-backwaters-india_163782-466.jpg?size=626&ext=jpg",
       "imageHint": "kerala backwaters"
     },
     {
@@ -137,6 +131,42 @@
       "description": "Tea plantations in Munnar, Kerala.",
       "imageUrl": "https://images.unsplash.com/photo-1593361668953-290c3c721a7a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtdW5uYXIlMjB0ZWElMjBwbGFudGF0aW9ufGVufDB8fHx8MTc2MzQzOTUwNnww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "tea plantation"
+    },
+    {
+      "id": "tour-goldentemple",
+      "description": "The Golden Temple in Amritsar.",
+      "imageUrl": "https://images.unsplash.com/photo-1545325324-6123fd149454?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "imageHint": "golden temple"
+    },
+    {
+      "id": "tour-goldentemple-2",
+      "description": "A close-up of the Golden Temple's architecture.",
+      "imageUrl": "https://images.unsplash.com/photo-1620022353383-f27a6a43033d?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "imageHint": "temple architecture"
+    },
+    {
+      "id": "tour-varanasi",
+      "description": "Evening Ganga Aarti ceremony in Varanasi.",
+      "imageUrl": "https://images.unsplash.com/photo-1524300576333-a39237e5c542?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "imageHint": "ganga aarti"
+    },
+    {
+      "id": "tour-varanasi-2",
+      "description": "Boats on the Ganges river at the ghats of Varanasi.",
+      "imageUrl": "https://images.unsplash.com/photo-1561361523-86d52f6f363c?q=80&w=2069&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "imageHint": "varanasi ghats"
+    },
+    {
+      "id": "package-goa",
+      "description": "A beautiful beach in Goa, India.",
+      "imageUrl": "https://images.unsplash.com/photo-1507525428034-b723a996f329?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "imageHint": "goa beach"
+    },
+    {
+      "id": "package-goa-2",
+      "description": "Colorful beach shacks in Goa.",
+      "imageUrl": "https://images.unsplash.com/photo-1590374899203-616c738096b4?q=80&w=1932&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "imageHint": "beach shack"
     }
   ]
 }

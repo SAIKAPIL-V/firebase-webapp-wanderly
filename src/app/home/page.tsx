@@ -19,12 +19,39 @@ import {
 import { listings } from '@/lib/dummy-data';
 import { ListingCard } from '@/components/listing-card';
 import { placeholderImages } from '@/lib/placeholder-images';
+import { useRouter } from 'next/navigation';
 
 export default function HomePage() {
+  const router = useRouter();
   const heroImage = placeholderImages.find((img) => img.id === 'hero');
   const featuredPlaces = listings.filter(l => l.type === 'tour' || l.type === 'package').slice(0, 4);
   const featuredHotels = listings.filter(l => l.type === 'hotel').slice(0, 4);
-  const [date, setDate] = useState<Date>();
+  
+  const [destination, setDestination] = useState('');
+  const [date, setDate] = useState<Date | undefined>();
+  const [guests, setGuests] = useState('');
+
+  const handleSearch = (e: React.FormEvent) => {
+    e.preventDefault();
+    const params = new URLSearchParams();
+    if (destination) {
+      // The search logic uses the country, so we'll try to extract it.
+      // This is a simple implementation. A more robust solution might use a location API.
+      const locationParts = destination.split(',').map(p => p.trim());
+      const country = locationParts.length > 1 ? locationParts[locationParts.length - 1] : locationParts[0];
+      params.set('country', country.toLowerCase());
+    }
+    if (date) {
+      // The current filter logic doesn't use date, but we'll pass it for future use.
+      params.set('date', format(date, 'yyyy-MM-dd'));
+    }
+    if (guests) {
+      // The current filter logic doesn't use guests, but we'll pass it for future use.
+      params.set('guests', guests);
+    }
+    router.push(`/search?${params.toString()}`);
+  };
+
 
   return (
     <div className="flex flex-col min-h-dvh">
@@ -51,14 +78,20 @@ export default function HomePage() {
 
           <Card className="mt-8 max-w-4xl mx-auto p-4 md:p-6 bg-background/90 backdrop-blur-sm">
             <CardContent className="p-0">
-              <form className="grid grid-cols-1 md:grid-cols-12 gap-4 items-end">
+              <form onSubmit={handleSearch} className="grid grid-cols-1 md:grid-cols-12 gap-4 items-end">
                 <div className="md:col-span-4 space-y-2">
                   <label htmlFor="destination" className="text-sm font-medium text-left text-foreground">
                     Destination
                   </label>
                   <div className="relative">
                     <MapPin className="absolute left-3 top-1/2 -translate-y-1/2 h-5 w-5 text-muted-foreground" />
-                    <Input id="destination" placeholder="e.g., Paris, France" className="pl-10" />
+                    <Input 
+                      id="destination" 
+                      placeholder="e.g., Paris, France" 
+                      className="pl-10" 
+                      value={destination}
+                      onChange={(e) => setDestination(e.target.value)}
+                    />
                   </div>
                 </div>
                 <div className="md:col-span-3 space-y-2">
@@ -94,15 +127,20 @@ export default function HomePage() {
                   </label>
                   <div className="relative">
                     <Users className="absolute left-3 top-1/2 -translate-y-1/2 h-5 w-5 text-muted-foreground" />
-                    <Input id="guests" type="number" placeholder="2" className="pl-10" />
+                    <Input 
+                      id="guests" 
+                      type="number" 
+                      placeholder="2" 
+                      className="pl-10" 
+                      value={guests}
+                      onChange={(e) => setGuests(e.target.value)}
+                    />
                   </div>
                 </div>
                 <div className="md:col-span-2">
-                  <Button asChild type="submit" className="w-full">
-                    <Link href="/search">
+                  <Button type="submit" className="w-full">
                       <Search className="mr-2 h-4 w-4" />
                       Search
-                    </Link>
                   </Button>
                 </div>
               </form>

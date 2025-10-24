@@ -61,16 +61,34 @@
       "imageHint": "colosseum"
     },
     {
+      "id": "tour-rome-2",
+      "description": "The Roman Forum.",
+      "imageUrl": "https://cdn.britannica.com/45/196945-050-CCF8BD72/Temple-of-Saturn-Arch-Septimius-Severus-Forum.jpg",
+      "imageHint": "roman forum"
+    },
+    {
       "id": "tour-canyon",
       "description": "A helicopter tour over the Grand Canyon.",
       "imageUrl": "https://images.unsplash.com/photo-1531694611353-d4758f86fa6d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxncmFuZCUyMGNhbnlvbnxlbnwwfHx8fDE3NjEyOTM5MjR8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "grand canyon"
     },
     {
+      "id": "tour-canyon-2",
+      "description": "A view from within the Grand Canyon.",
+      "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTct4kqJl6cqduGiWc9V8gn4km5z7xuJSBUqA&s",
+      "imageHint": "canyon view"
+    },
+    {
       "id": "package-safari",
       "description": "An African safari adventure.",
       "imageUrl": "https://images.unsplash.com/photo-1674787657711-e8e84fc89c19?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxzYWZhcmklMjB3aWxkbGlmZXxlbnwwfHx8fDE3NjEyOTM5MjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "safari wildlife"
+    },
+    {
+      "id": "package-safari-2",
+      "description": "Annual migration in the Serengeti.",
+      "imageUrl": "https://image.kesari.in/upload/VT/Serengeti-annual-migration.jpg",
+      "imageHint": "serengeti migration"
     },
     {
       "id": "user-avatar-1",
@@ -127,6 +145,12 @@
       "imageHint": "amber fort"
     },
     {
+      "id": "tour-jaipur-3",
+      "description": "Jal Mahal palace in Jaipur.",
+      "imageUrl": "https://static.toiimg.com/img/115224983/Master.jpg",
+      "imageHint": "jal mahal"
+    },
+    {
       "id": "package-kerala",
       "description": "Kerala backwaters houseboat.",
       "imageUrl": "https://img.freepik.com/free-photo/houseboat-kerala-backwaters-india_163782-466.jpg?size=626&ext=jpg",
@@ -139,6 +163,12 @@
       "imageHint": "tea plantation"
     },
     {
+      "id": "package-kerala-3",
+      "description": "Another view of a houseboat in Kerala.",
+      "imageUrl": "https://www.keralaholidays.com/uploads/tourpackages/main/wwww.jpg",
+      "imageHint": "kerala houseboat"
+    },
+    {
       "id": "tour-goldentemple",
       "description": "The Golden Temple in Amritsar.",
       "imageUrl": "https://assets.cntraveller.in/photos/6368e174a788c013ce0f6c11/master/w_1600%2Cc_limit/golden-temple-3.jpg",
@@ -147,7 +177,7 @@
     {
       "id": "tour-goldentemple-2",
       "description": "A close-up of the Golden Temple's architecture.",
-      "imageUrl": "https://images.unsplash.com/photo-1620022353383-f27a6a43033d?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "imageUrl": "https://www.civitatis.com/f/india/amritsar/tour-templo-dorado-589x392.jpg",
       "imageHint": "temple architecture"
     },
     {
@@ -159,7 +189,7 @@
     {
       "id": "tour-varanasi-2",
       "description": "Boats on the Ganges river at the ghats of Varanasi.",
-      "imageUrl": "https://images.unsplash.com/photo-1561361523-86d52f6f363c?q=80&w=2069&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "imageUrl": "https://kashiyatra.in/wp-content/uploads/2023/10/assi-ghat-ganga-aarti.jpeg",
       "imageHint": "varanasi ghats"
     },
     {
@@ -173,6 +203,12 @@
       "description": "Colorful beach shacks in Goa.",
       "imageUrl": "https://images.unsplash.com/photo-1590374899203-616c738096b4?q=80&w=1932&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
       "imageHint": "beach shack"
+    },
+    {
+      "id": "package-goa-3",
+      "description": "An aerial view of a Goan beach.",
+      "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKYeAtlsj5o4FXzlXgOON1v6c-x2WwMMFdYDPD6IUgu2SkuwAsFCtgPLH2BAN-zlsnPhA&usqp=CAU",
+      "imageHint": "goa aerial"
     }
   ]
 }

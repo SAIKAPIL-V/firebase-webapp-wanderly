@@ -1,8 +1,39 @@
 import { listings } from '@/lib/dummy-data';
 import { ListingCard } from '@/components/listing-card';
 import { Filters } from './filters';
+import type { Listing } from '@/lib/types';
 
-export default function SearchPage() {
+export default function SearchPage({
+  searchParams,
+}: {
+  searchParams: { [key: string]: string | string[] | undefined };
+}) {
+
+  const filteredListings = listings.filter((listing: Listing) => {
+    const country = searchParams.country as string | undefined;
+    const type = searchParams.type as string | undefined;
+    const price = searchParams.price ? Number(searchParams.price) : undefined;
+    const rating = searchParams.rating ? Number(searchParams.rating) : undefined;
+
+    if (country && listing.location.split(', ')[1].toLowerCase() !== country) {
+      return false;
+    }
+
+    if (type && !type.split(',').includes(listing.type)) {
+      return false;
+    }
+
+    if (price && listing.basePrice > price) {
+      return false;
+    }
+    
+    if (rating && listing.rating < rating) {
+        return false;
+    }
+
+    return true;
+  });
+
   return (
     <div className="container mx-auto px-4 md:px-6 py-8">
       <div className="mb-8">
@@ -10,7 +41,7 @@ export default function SearchPage() {
           Search Results
         </h1>
         <p className="mt-2 text-muted-foreground md:text-lg">
-          We found {listings.length} amazing places for you.
+          We found {filteredListings.length} amazing places for you.
         </p>
       </div>
 
@@ -22,11 +53,18 @@ export default function SearchPage() {
         </aside>
 
         <main className="lg:col-span-3">
-          <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-6">
-            {listings.map((listing) => (
-              <ListingCard key={listing.id} listing={listing} />
-            ))}
-          </div>
+            {filteredListings.length > 0 ? (
+                <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-6">
+                    {filteredListings.map((listing) => (
+                    <ListingCard key={listing.id} listing={listing} />
+                    ))}
+                </div>
+            ) : (
+                <div className="flex flex-col items-center justify-center text-center py-16">
+                    <h2 className="text-2xl font-bold font-headline">No results found</h2>
+                    <p className="mt-2 text-muted-foreground">Try adjusting your filters to find what you're looking for.</p>
+                </div>
+            )}
         </main>
       </div>
     </div>

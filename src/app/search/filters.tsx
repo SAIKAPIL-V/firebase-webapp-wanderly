@@ -1,5 +1,7 @@
 'use client';
 
+import { useState, useEffect } from 'react';
+import { useSearchParams, useRouter, usePathname } from 'next/navigation';
 import { listings } from '@/lib/dummy-data';
 import {
   Card,
@@ -19,9 +21,80 @@ import {
   SelectTrigger,
   SelectValue,
 } from "@/components/ui/select"
+import { formatPrice } from '@/lib/utils';
 
 export function Filters() {
+  const router = useRouter();
+  const pathname = usePathname();
+  const searchParams = useSearchParams();
+  
   const countries = Array.from(new Set(listings.map(l => l.location.split(', ')[1])));
+
+  const [country, setCountry] = useState(searchParams.get('country') || 'all');
+  const [types, setTypes] = useState<string[]>(searchParams.get('type')?.split(',') || []);
+  const [price, setPrice] = useState(Number(searchParams.get('price')) || 300000);
+  const [rating, setRating] = useState(Number(searchParams.get('rating')) || 0);
+  const [isClient, setIsClient] = useState(false);
+
+  useEffect(() => {
+    setIsClient(true);
+  }, []);
+
+  const handleTypeChange = (type: string, checked: boolean) => {
+    setTypes(prev => 
+      checked ? [...prev, type] : prev.filter(t => t !== type)
+    );
+  };
+  
+  const handleRatingChange = (newRating: number, checked: boolean) => {
+    setRating(prev => {
+        if (checked) {
+            return newRating; // Set to the new rating
+        }
+        if (prev === newRating) {
+            return 0; // Uncheck if it's the current rating
+        }
+        return prev;
+    });
+  };
+
+
+  const handleApplyFilters = () => {
+    const params = new URLSearchParams(searchParams);
+    if (country && country !== 'all') {
+      params.set('country', country);
+    } else {
+      params.delete('country');
+    }
+
+    if (types.length > 0) {
+      params.set('type', types.join(','));
+    } else {
+      params.delete('type');
+    }
+
+    if (price < 300000) {
+        params.set('price', price.toString());
+    } else {
+        params.delete('price');
+    }
+    
+    if (rating > 0) {
+        params.set('rating', rating.toString());
+    } else {
+        params.delete('rating');
+    }
+
+    router.push(`${pathname}?${params.toString()}`);
+  };
+  
+  const handleClearFilters = () => {
+    setCountry('all');
+    setTypes([]);
+    setPrice(300000);
+    setRating(0);
+    router.push(pathname);
+  };
 
   return (
     <Card>
@@ -31,14 +104,14 @@ export function Filters() {
       <CardContent className="space-y-6">
         <div className="space-y-3">
           <h4 className="font-semibold">Country</h4>
-          <Select>
+          <Select value={country} onValueChange={setCountry}>
             <SelectTrigger className="w-full">
               <SelectValue placeholder="All Countries" />
             </SelectTrigger>
             <SelectContent>
               <SelectItem value="all">All Countries</SelectItem>
-              {countries.map(country => (
-                <SelectItem key={country} value={country.toLowerCase()}>{country}</SelectItem>
+              {countries.map(c => (
+                <SelectItem key={c} value={c.toLowerCase()}>{c}</SelectItem>
               ))}
             </SelectContent>
           </Select>
@@ -47,44 +120,47 @@ export function Filters() {
         <div className="space-y-3">
           <h4 className="font-semibold">Listing Type</h4>
           <div className="flex items-center space-x-2">
-            <Checkbox id="type-tour" />
+            <Checkbox id="type-tour" checked={types.includes('tour')} onCheckedChange={(checked) => handleTypeChange('tour', !!checked)} />
             <Label htmlFor="type-tour">Tours</Label>
           </div>
           <div className="flex items-center space-x-2">
-            <Checkbox id="type-hotel" />
+            <Checkbox id="type-hotel" checked={types.includes('hotel')} onCheckedChange={(checked) => handleTypeChange('hotel', !!checked)}/>
             <Label htmlFor="type-hotel">Hotels</Label>
           </div>
           <div className="flex items-center space-x-2">
-            <Checkbox id="type-package" />
+            <Checkbox id="type-package" checked={types.includes('package')} onCheckedChange={(checked) => handleTypeChange('package', !!checked)}/>
             <Label htmlFor="type-package">Packages</Label>
           </div>
         </div>
         <Separator />
         <div className="space-y-4">
-          <h4 className="font-semibold">Price Range</h4>
-          <Slider defaultValue={[25000]} max={300000} step={1000} />
+          <h4 className="font-semibold">Max Price</h4>
+          {isClient && <Slider value={[price]} max={300000} step={1000} onValueChange={(value) => setPrice(value[0])} />}
           <div className="flex justify-between text-sm text-muted-foreground">
-            <span>₹0</span>
-            <span>₹300000+</span>
+            <span>{formatPrice(0)}</span>
+            <span>{formatPrice(price)}+</span>
           </div>
         </div>
         <Separator />
         <div className="space-y-3">
           <h4 className="font-semibold">Rating</h4>
           <div className="flex items-center space-x-2">
-            <Checkbox id="rating-5" />
+            <Checkbox id="rating-5" checked={rating === 5} onCheckedChange={(checked) => handleRatingChange(5, !!checked)} />
             <Label htmlFor="rating-5">5 stars</Label>
           </div>
           <div className="flex items-center space-x-2">
-            <Checkbox id="rating-4" />
+            <Checkbox id="rating-4" checked={rating === 4} onCheckedChange={(checked) => handleRatingChange(4, !!checked)} />
             <Label htmlFor="rating-4">4 stars & up</Label>
           </div>
           <div className="flex items-center space-x-2">
-            <Checkbox id="rating-3" />
+            <Checkbox id="rating-3" checked={rating === 3} onCheckedChange={(checked) => handleRatingChange(3, !!checked)} />
             <Label htmlFor="rating-3">3 stars & up</Label>
           </div>
         </div>
-        <Button className="w-full">Apply Filters</Button>
+        <div className="flex flex-col gap-2">
+            <Button onClick={handleApplyFilters} className="w-full">Apply Filters</Button>
+            <Button onClick={handleClearFilters} className="w-full" variant="outline">Clear Filters</Button>
+        </div>
       </CardContent>
     </Card>
   );

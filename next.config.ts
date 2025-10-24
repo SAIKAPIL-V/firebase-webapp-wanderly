@@ -30,9 +30,17 @@ const nextConfig: NextConfig = {
       { hostname: 'cf.bstatic.com' },
       { hostname: 'www.mansfieldmtbuller.com.au' },
       { hostname: 'www.thesuitelife.com.hk' },
+      { hostname: 'cdn.prod.website-files.com' },
+      { hostname: 'images.trvl-media.com' },
+      { hostname: 'www.greavesindia.co.uk' },
+      { hostname: 'www.americanexpress.com' },
+      { hostname: 'lh3.googleusercontent.com' },
       { hostname: '**.com' },
       { hostname: '**.in' },
       { hostname: '**.org' },
+      { hostname: '**.net' },
+      { hostname: '**.co.uk' },
+      { hostname: '**.io' }
     ],
   },
   devIndicators: {

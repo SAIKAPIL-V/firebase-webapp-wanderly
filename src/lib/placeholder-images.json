@@ -32,14 +32,14 @@
     },
     {
       "id": "hotel-mulia-bali",
-      "description": "The iconic Oasis Pool at Mulia Resort in Bali.",
-      "imageUrl": "https://www.themulia.com/d/muliaresortbali/media/PAGE_BANNER_IMAGES/Pool-Area.jpg",
-      "imageHint": "resort pool"
+      "description": "Courtyard View at Mulia Resort in Bali.",
+      "imageUrl": "https://cdn.prod.website-files.com/6624ff6a5db57a668993dd4c/669a11ba30a6cbbfc8e4755f_MRB-Courtyard%20View.webp",
+      "imageHint": "resort courtyard"
     },
     {
       "id": "hotel-mulia-bali-2",
       "description": "Beachfront view of Mulia Resort.",
-      "imageUrl": "https://www.kiwicollection.com/collections/2021/08/Mulia-Bali-The-Oasis-Pool-cabanas-1320x880.jpg",
+      "imageUrl": "https://images.trvl-media.com/lodging/6000000/5550000/5548300/5548225/08b192ed.jpg?impolicy=resizecrop&rw=575&rh=575&ra=fill",
       "imageHint": "beach resort"
     },
     {
@@ -200,8 +200,8 @@
     },
     {
       "id": "hotel-oberoi-agra",
-      "description": "Luxury hotel exterior with Mughal-inspired design.",
-      "imageUrl": "https://images.unsplash.com/photo-1621293954908-8984a1c7c903?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "description": "Luxury hotel exterior of The Oberoi Amarvilas.",
+      "imageUrl": "https://www.greavesindia.co.uk/wp-content/uploads/2016/11/Greaves_The_Oberoi_Amarvilas.jpg",
       "imageHint": "luxury hotel"
     },
     {
@@ -213,20 +213,20 @@
     {
       "id": "hotel-oberoi-agra-3",
       "description": "A suite with a view of the Taj Mahal.",
-      "imageUrl": "https://www.oberoihotels.com/-/media/oberoi-hotels/website-images/the-oberoi-amarvilas-agra/room-and-suites/new-premier-room-with-balcony/premier-room-with-balcony-2-2000x1125.jpg",
+      "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTw7omCVNpVzit-NgDCjVHPQJrl30u62JMChA&s",
       "imageHint": "hotel suite"
     },
     {
       "id": "hotel-ritz-kyoto",
-      "description": "Serene interior of The Ritz-Carlton, Kyoto.",
-      "imageUrl": "https://www.discoverkyoto.com/wp-content/uploads/2023/04/ritz-carlton-kyoto-the-ritz-carlton-suite-living-room-2000x1250-1.jpg",
-      "imageHint": "luxury interior"
+      "description": "Exterior of The Ritz-Carlton, Kyoto.",
+      "imageUrl": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2e/1e/41/c1/hotel-exterior.jpg?w=900&h=500&s=1",
+      "imageHint": "hotel exterior"
     },
     {
       "id": "hotel-ritz-kyoto-2",
-      "description": "Hotel exterior along the Kamogawa river.",
-      "imageUrl": "https://news.maxabout.com/wp-content/uploads/2019/04/Ritz-Carlton-Kyoto-2-1024x683.jpg",
-      "imageHint": "hotel exterior"
+      "description": "A garden water feature at the hotel.",
+      "imageUrl": "https://www.americanexpress.com/en-us/travel/discover/photos/301157/64188/530/other_garden_waterfeature02.jpg?ch=310",
+      "imageHint": "hotel garden"
     },
     {
       "id": "hotel-ritz-kyoto-3",
@@ -237,13 +237,13 @@
     {
       "id": "hotel-four-seasons-paris",
       "description": "Luxurious suite at Four Seasons George V.",
-      "imageUrl": "https://www.fourseasons.com/alt/img-opt/~70.1530.0,0000-0,0000-1600,0000-900,0000/publish/content/dam/fourseasons/images/web/PAR/PAR_1471_original.jpg",
+      "imageUrl": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/294102199.jpg?k=c6c79806fa7ba4510c8c8a886cd0597cde2fdfe954fa4198dfb32a078470bb09&o=&hp=1",
       "imageHint": "luxury suite"
     },
     {
       "id": "hotel-four-seasons-paris-2",
       "description": "The grand entrance of the hotel.",
-      "imageUrl": "https://image-tc.galaxy.tf/wijpeg-9fo4k4tu9326m0x15gyf324jx/four-seasons-george-v-paris.jpg",
+      "imageUrl": "https://media-cdn.tripadvisor.com/media/photo-s/01/c6/c1/7f/front-entrance.jpg",
       "imageHint": "hotel entrance"
     },
     {
@@ -254,14 +254,14 @@
     },
     {
       "id": "hotel-russie-rome",
-      "description": "The secret garden at Hotel de Russie in Rome.",
-      "imageUrl": "https://www.roccofortehotels.com/media/27233/hotel-de-russie-secret-garden.jpg",
-      "imageHint": "secret garden"
+      "description": "The exterior of Hotel de Russie in Rome.",
+      "imageUrl": "https://images.trvl-media.com/lodging/1000000/530000/523800/523751/08ac9e11.jpg?impolicy=resizecrop&rw=575&rh=575&ra=fill",
+      "imageHint": "rome hotel"
     },
     {
       "id": "hotel-russie-rome-2",
       "description": "A stylishly appointed suite.",
-      "imageUrl": "https://www.roccofortehotels.com/media/31163/vaselli-suite-living-room.jpg",
+      "imageUrl": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/35196181.jpg?k=735723d2a17ee29ec447b9d0bcaa1dc79f1acb97f11f79ab62fec19d4a34fbcf&o=&hp=1",
       "imageHint": "hotel suite"
     },
     {
@@ -273,7 +273,7 @@
     {
       "id": "hotel-bellagio-vegas",
       "description": "The iconic Fountains of Bellagio.",
-      "imageUrl": "https://bellagio.mgmresorts.com/content/dam/MGM/bellagio/hotel/bellagio-hotel-exterior-dusk-fountains.tif",
+      "imageUrl": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0a/5d/59/60/bellagio-hero-2016.jpg?w=900&h=500&s=1",
       "imageHint": "fountain show"
     },
     {
@@ -285,7 +285,7 @@
     {
       "id": "hotel-bellagio-vegas-3",
       "description": "A guest room overlooking the Las Vegas strip.",
-      "imageUrl": "https://bellagio.mgmresorts.com/content/dam/MGM/bellagio/hotel/resort-king-room/bellagio-hotel-resort-king-room-purple.tif",
+      "imageUrl": "https://lh3.googleusercontent.com/proxy/Dgj5jKtflBz5-QavZgHEf7XDAq4-VOpCHGJCj0AOkEZKbdCbb433OlAsFrail5myIb5p1ff3cb3_UEf__lnGspJgNt30zOVTiVjUzGm6uE0NbL8MArQnBxvtwVqrLDlGjCIRT8ZTqS1KCAwUMW9IEFblDCEHSA=s1360-w1360-h1020-rw",
       "imageHint": "city view"
     },
     {

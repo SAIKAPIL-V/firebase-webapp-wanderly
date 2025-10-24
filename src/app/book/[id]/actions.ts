@@ -7,7 +7,7 @@ const bookingSchema = z.object({
   listingId: z.string(),
   startDate: z.string().transform((str) => new Date(str).toISOString()),
   endDate: z.string().transform((str) => new Date(str).toISOString()),
-  guests: z.string().transform((str) => parseInt(str, 10)),
+  guests: z.coerce.number().int().positive('Number of guests must be at least 1.'),
 });
 
 export async function handleBookingValidation(

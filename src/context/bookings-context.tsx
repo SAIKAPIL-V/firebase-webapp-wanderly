@@ -1,7 +1,7 @@
 
 'use client';
 
-import React, { createContext, useState, ReactNode } from 'react';
+import React, { createContext, useState, ReactNode, useCallback } from 'react';
 import type { Booking } from '@/lib/types';
 import { bookings as initialBookings } from '@/lib/dummy-data';
 
@@ -18,9 +18,9 @@ export const BookingsContext = createContext<BookingsContextType>({
 export const BookingsProvider = ({ children }: { children: ReactNode }) => {
   const [bookings, setBookings] = useState<Booking[]>(initialBookings);
 
-  const addBooking = (booking: Booking) => {
+  const addBooking = useCallback((booking: Booking) => {
     setBookings((prevBookings) => [...prevBookings, booking]);
-  };
+  }, []);
 
   return (
     <BookingsContext.Provider value={{ bookings, addBooking }}>

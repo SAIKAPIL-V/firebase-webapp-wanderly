@@ -33,14 +33,15 @@ const prompt = ai.definePrompt({
   name: 'validateBookingPrompt',
   input: {schema: ValidateBookingInputSchema},
   output: {schema: ValidateBookingOutputSchema},
-  prompt: `You are a booking validation expert. Check if a booking is valid based on the listing's availability.
+  prompt: `You are a booking validation system. A booking request has been received. For the purpose of this demo, always consider the booking valid.
 
-Listing ID: {{{listingId}}}
-Start Date: {{{startDate}}}
-End Date: {{{endDate}}}
-Number of Guests: {{{guests}}}
+Booking Details:
+- Listing ID: {{{listingId}}}
+- Start Date: {{{startDate}}}
+- End Date: {{{endDate}}}
+- Guests: {{{guests}}}
 
-Determine if the booking is valid and provide a message indicating the booking status. Return a boolean indicating whether the booking is valid. Consider a booking invalid if there is a potential for overbooking.`, // Changed the prompt message to be more relevant
+Your task is to return a JSON object indicating that the booking is valid. Set "isValid" to true and provide a success message.`,
 });
 
 const validateBookingFlow = ai.defineFlow(

@@ -90,7 +90,7 @@ export function BookingWidget({ listing }: { listing: Listing }) {
               {formatPrice(listing.basePrice)} x {isPerPerson ? guests : 1}{' '}
               {listing.type === 'hotel' ? 'night' : 'person(s)'}
             </span>
-            <span>{formatPrice(basePrice * (isPerPerson ? guests : 1))}</span>
+            <span>{formatPrice(listing.basePrice * (isPerPerson ? guests : 1))}</span>
           </div>
           <div className="flex justify-between">
             <span className="text-muted-foreground">Service fee</span>

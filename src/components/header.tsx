@@ -1,3 +1,4 @@
+
 'use client';
 
 import Link from 'next/link';
@@ -64,7 +65,14 @@ export function Header() {
   const renderNavLinks = (isMobile: boolean) =>
     navLinks.map((link) => {
       const isActive = pathname === link.href;
-      const LinkComponent = isMobile ? SheetClose : 'div';
+      
+      const linkContent = (
+        <>
+          <link.icon className="mr-2 h-4 w-4" />
+          {link.label}
+        </>
+      );
+
       return (
         <Button
           key={link.href}
@@ -78,12 +86,13 @@ export function Header() {
             isMobile ? 'w-full text-lg py-6' : 'w-auto'
           )}
         >
-          <LinkComponent asChild={isMobile}>
-            <Link href={link.href}>
-              <link.icon className="mr-2 h-4 w-4" />
-              {link.label}
-            </Link>
-          </LinkComponent>
+          {isMobile ? (
+            <SheetClose asChild>
+              <Link href={link.href}>{linkContent}</Link>
+            </SheetClose>
+          ) : (
+            <Link href={link.href}>{linkContent}</Link>
+          )}
         </Button>
       );
     });

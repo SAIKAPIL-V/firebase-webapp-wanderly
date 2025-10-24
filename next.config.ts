@@ -52,6 +52,18 @@ const nextConfig: NextConfig = {
         port: '',
         pathname: '/**',
       },
+      {
+        protocol: 'https',
+        hostname: 'assets.cntraveller.in',
+        port: '',
+        pathname: '/**',
+      },
+      {
+        protocol: 'https',
+        hostname: 'www.oyorooms.com',
+        port: '',
+        pathname: '/**',
+      },
     ],
   },
   devIndicators: {

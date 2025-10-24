@@ -1,7 +1,7 @@
 'use client';
 import Link from 'next/link';
 import Image from 'next/image';
-import { bookings, listings } from '@/lib/dummy-data';
+import { listings } from '@/lib/dummy-data';
 import { Button } from '@/components/ui/button';
 import {
   Card,
@@ -15,9 +15,11 @@ import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
 import { Badge } from '@/components/ui/badge';
 import { Calendar, MapPin } from 'lucide-react';
 import { format } from 'date-fns';
-import { useState, useEffect } from 'react';
+import { useState, useEffect, useContext } from 'react';
+import { BookingsContext } from '@/context/bookings-context';
 
 function BookingCard({ bookingId }: { bookingId: string }) {
+  const { bookings } = useContext(BookingsContext);
   const booking = bookings.find((b) => b.id === bookingId);
   if (!booking) return null;
 
@@ -76,6 +78,7 @@ function BookingCard({ bookingId }: { bookingId: string }) {
 }
 
 export default function DashboardPage() {
+    const { bookings } = useContext(BookingsContext);
     const [today, setToday] = useState(new Date());
 
     useEffect(() => {

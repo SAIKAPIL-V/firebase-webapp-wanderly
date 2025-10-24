@@ -593,6 +593,78 @@
       "description": "The exterior of Novotel Goa Candolim.",
       "imageUrl": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/528343997.jpg?k=3f4e156402281a8a25c117d3d25816c703a55b4122d2f2d96c1410aad1b28906&o=&hp=1",
       "imageHint": "hotel exterior"
+    },
+    {
+      "id": "package-world-tour-1",
+      "description": "The ancient wonder of Machu Picchu in Peru.",
+      "imageUrl": "https://images.unsplash.com/photo-1587595431628-9531571153a8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtYWNodSUyMHBpY2NodXxlbnwwfHx8fDE3NjM2NTM2MzN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "machu picchu"
+    },
+    {
+      "id": "package-world-tour-2",
+      "description": "The Great Pyramids of Giza in Egypt.",
+      "imageUrl": "https://images.unsplash.com/photo-1572436188252-a5482f91b5c9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxneXB0JTIwcHlyYW1pZHN8ZW58MHx8fHwxNzYzNjUzNjU3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "giza pyramids"
+    },
+    {
+      "id": "package-world-tour-3",
+      "description": "A montage of world landmarks.",
+      "imageUrl": "https://img.freepik.com/free-photo/view-famous-3d-model-representation-world-Wanderlust_23-2151093325.jpg",
+      "imageHint": "world landmarks"
+    },
+    {
+      "id": "package-france-tour-1",
+      "description": "The beautiful coastline of the French Riviera.",
+      "imageUrl": "https://images.unsplash.com/photo-1560882583-b29c2920c659?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxmcmVuY2glMjByaXZpZXJhfGVufDB8fHx8MTc2MzY1MzgwMHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "french riviera"
+    },
+    {
+      "id": "package-france-tour-2",
+      "description": "Vineyards in the Bordeaux region of France.",
+      "imageUrl": "https://images.unsplash.com/photo-1596700345093-470a1a3a4c54?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxib3JkZWF1eCUyMHZpbmV5YXJkfGVufDB8fHx8MTc2MzY1MzgyOXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "bordeaux vineyards"
+    },
+    {
+      "id": "package-france-tour-3",
+      "description": "The Sacré-Cœur Basilica in Montmartre, Paris.",
+      "imageUrl": "https://images.unsplash.com/photo-1569941885144-48f1b8a90184?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxtb250bWFydHJlJTIwcGFyaXN8ZW58MHx8fHwxNzYzNjUzODUxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "montmartre paris"
+    },
+    {
+      "id": "package-india-tour-1",
+      "description": "India Gate in New Delhi.",
+      "imageUrl": "https://images.unsplash.com/photo-1587474260584-136574528ed5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxpbmRpYSUyMGdhdGV8ZW58MHx8fHwxNzYzNjUzODg5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "india gate"
+    },
+    {
+      "id": "package-india-tour-2",
+      "description": "Humayun's Tomb in Delhi.",
+      "imageUrl": "https://images.unsplash.com/photo-1579781354098-341279a103b4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxodW1heXVuJTIwdG9tYnxlbnwwfHx8fDE3NjM2NTM5MDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "humayun tomb"
+    },
+    {
+      "id": "package-india-tour-3",
+      "description": "A colorful market in Jaipur.",
+      "imageUrl": "https://images.unsplash.com/photo-1618334464209-a1b551061b47?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxqYWlwdXIlMjBtYXJrZXR8ZW58MHx8fHwxNzYzNjUzOTI5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "jaipur market"
+    },
+    {
+      "id": "package-nz-tour-1",
+      "description": "The majestic Milford Sound in New Zealand.",
+      "imageUrl": "https://images.unsplash.com/photo-1505373339962-d27c6278782f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtaWxmb3JkJTIwc291bmR8ZW58MHx8fHwxNzYzNjU0MDIwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "milford sound"
+    },
+    {
+      "id": "package-nz-tour-2",
+      "description": "A helicopter on Franz Josef Glacier.",
+      "imageUrl": "https://images.unsplash.com/photo-1558237785-3b9a0374643c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxmcmFueiUyMGpvc2VmJTIwZ2xhY2llcnxlbnwwfHx8fDE3NjM2NTQwNDR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "franz josef"
+    },
+    {
+      "id": "package-nz-tour-3",
+      "description": "Lake Wakatipu in Queenstown.",
+      "imageUrl": "https://images.unsplash.com/photo-1589947806596-7248b69ad93e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxsYWtlJTIwd2FrYXRpcHV8ZW58MHx8fHwxNzYzNjU0MDY5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "queenstown lake"
     }
   ]
 }

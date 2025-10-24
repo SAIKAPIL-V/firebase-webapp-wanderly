@@ -504,6 +504,85 @@ export const listings: Listing[] = [
     amenities: ['Outdoor Pools', 'Kids Play Area', 'Fitness Center', 'Walking distance to beach', 'Sports Zone'],
     rating: 4.5,
     reviewsCount: 3200
+  },
+  {
+    id: '37',
+    title: 'The Ultimate World Wanderer',
+    type: 'package',
+    location: 'Global',
+    description: 'A once-in-a-lifetime 30-day journey across the globe, visiting iconic landmarks and hidden gems. From the romance of Paris to the wonders of Machu Picchu, this is the ultimate adventure.',
+    images: placeholderImages.filter(img => img.id.includes('world-tour')),
+    basePrice: 1500000,
+    capacity: 12,
+    hostId: 'host30',
+    amenities: ['Business Class Flights', '5-Star Hotels', 'Private Tours', 'All-Inclusive'],
+    rating: 5.0,
+    reviewsCount: 75,
+    itinerary: [
+      { day: 1, title: 'Paris: The City of Light', description: 'Arrival in Paris, check into your luxury hotel. Evening Eiffel Tower tour and welcome dinner.' },
+      { day: 5, title: 'Rome: The Eternal City', description: 'Fly to Rome. Private tour of the Colosseum and Roman Forum.' },
+      { day: 10, title: 'Giza: Ancient Wonders', description: 'Fly to Cairo. Visit the Great Pyramids of Giza and the Sphinx.' },
+      { day: 15, title: 'Agra: The Symbol of Love', description: 'Travel to Agra for a sunrise visit to the magnificent Taj Mahal.' },
+      { day: 20, title: 'Kyoto: Imperial Japan', description: 'Fly to Kyoto. Explore ancient temples, serene gardens, and the Gion district.' },
+      { day: 25, title: 'Cusco: Gateway to Machu Picchu', description: 'Fly to Peru and take a scenic train journey to the lost city of Machu Picchu.' },
+    ]
+  },
+  {
+    id: '38',
+    title: 'Essence of France',
+    type: 'package',
+    location: 'France',
+    description: 'A 10-day tour exploring the best of France. From the romantic streets of Paris to the sunny vineyards of Bordeaux and the glamorous French Riviera.',
+    images: placeholderImages.filter(img => img.id.includes('france-tour')),
+    basePrice: 350000,
+    capacity: 16,
+    hostId: 'host1',
+    amenities: ['High-Speed Train Travel', 'Boutique Hotels', 'Wine Tasting', 'Cooking Class'],
+    rating: 4.8,
+    reviewsCount: 150,
+    itinerary: [
+      { day: 1, title: 'Arrival in Paris', description: 'Explore Montmartre and enjoy a welcome dinner.' },
+      { day: 4, title: 'Bordeaux Vineyards', description: 'Travel to Bordeaux for wine tasting and a chateau stay.' },
+      { day: 7, title: 'French Riviera', description: 'Journey to Nice and explore the stunning coastline, including Monaco.' },
+    ]
+  },
+  {
+    id: '39',
+    title: 'Incredible India: A Golden Triangle Journey',
+    type: 'package',
+    location: 'India',
+    description: 'A classic 7-day tour of India\'s Golden Triangle. Discover the history and culture of Delhi, the iconic Taj Mahal in Agra, and the royal splendor of Jaipur.',
+    images: placeholderImages.filter(img => img.id.includes('india-tour')),
+    basePrice: 95000,
+    capacity: 20,
+    hostId: 'host8',
+    amenities: ['Private AC Vehicle', '5-Star Accommodation', 'Expert Local Guides', 'Rickshaw Ride in Delhi'],
+    rating: 4.8,
+    reviewsCount: 550,
+    itinerary: [
+      { day: 1, title: 'Arrival in Delhi', description: 'Explore Old and New Delhi, including Humayun\'s Tomb and Qutub Minar.' },
+      { day: 3, title: 'The Taj Mahal, Agra', description: 'Drive to Agra and witness the beauty of the Taj Mahal and Agra Fort.' },
+      { day: 5, title: 'The Pink City, Jaipur', description: 'Travel to Jaipur and visit Amber Fort, City Palace, and Hawa Mahal.' },
+    ]
+  },
+  {
+    id: '40',
+    title: 'New Zealand Adventure: Fjords & Mountains',
+    type: 'package',
+    location: 'New Zealand',
+    description: 'An epic 12-day adventure across New Zealand\'s South Island. From the adventure capital of Queenstown to the majestic Milford Sound and stunning glaciers.',
+    images: placeholderImages.filter(img => img.id.includes('nz-tour')),
+    basePrice: 450000,
+    capacity: 14,
+    hostId: 'host31',
+    amenities: ['Scenic Flights', 'Cruise on Milford Sound', 'Heli-Hike on a Glacier', 'Luxury Lodges'],
+    rating: 4.9,
+    reviewsCount: 220,
+    itinerary: [
+      { day: 1, title: 'Queenstown: Adventure Capital', description: 'Arrival in Queenstown. Explore the city and enjoy lake views.' },
+      { day: 4, title: 'Milford Sound Cruise', description: 'Journey to the stunning Milford Sound for an overnight cruise through the fjord.' },
+      { day: 8, title: 'Franz Josef Glacier', description: 'Travel up the West Coast to experience a guided heli-hike on the Franz Josef Glacier.' },
+    ]
   }
 ];
 

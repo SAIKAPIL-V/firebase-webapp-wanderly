@@ -8,6 +8,9 @@ import {
   SheetContent,
   SheetTrigger,
   SheetClose,
+  SheetHeader,
+  SheetTitle,
+  SheetDescription,
 } from '@/components/ui/sheet';
 import {
   Menu,
@@ -118,6 +121,10 @@ export function Header() {
             </Button>
           </SheetTrigger>
           <SheetContent side="left" className="p-4">
+            <SheetHeader className="sr-only">
+              <SheetTitle>Navigation Menu</SheetTitle>
+              <SheetDescription>Main navigation links for Wanderly</SheetDescription>
+            </SheetHeader>
             <Link href="/" className="mb-8 flex items-center gap-2 text-lg font-bold font-headline">
               <SheetClose asChild>
                 <WanderlyIcon className="h-6 w-6 text-primary" />

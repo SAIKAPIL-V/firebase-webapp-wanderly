@@ -23,6 +23,7 @@ import {
   LogOut,
   LayoutDashboard,
   Home,
+  Map,
 } from 'lucide-react';
 import { WanderlyIcon } from './icons';
 import {
@@ -34,7 +35,6 @@ import {
   DropdownMenuTrigger,
 } from './ui/dropdown-menu';
 import { Avatar, AvatarFallback, AvatarImage } from './ui/avatar';
-import { placeholderImages } from '@/lib/placeholder-images';
 import { usePathname } from 'next/navigation';
 import { cn } from '@/lib/utils';
 import { useUser, useAuth } from '@/firebase';
@@ -44,6 +44,7 @@ import { useRouter } from 'next/navigation';
 const navLinks = [
   { href: '/home', label: 'Home', icon: Home },
   { href: '/search', label: 'Search', icon: Search },
+  { href: '/search?type=tour,package', label: 'Places', icon: Map },
   { href: '/packages', label: 'Packages', icon: Package },
   { href: '/hotels', label: 'Hotels', icon: Hotel },
   { href: '/about', label: 'About', icon: Info },
@@ -121,7 +122,7 @@ export function Header() {
             </Button>
           </SheetTrigger>
           <SheetContent side="left" className="p-4">
-            <SheetHeader className="sr-only">
+             <SheetHeader className="sr-only">
               <SheetTitle>Navigation Menu</SheetTitle>
               <SheetDescription>Main navigation links for Wanderly</SheetDescription>
             </SheetHeader>

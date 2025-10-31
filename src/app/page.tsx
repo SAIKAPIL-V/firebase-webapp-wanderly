@@ -39,7 +39,11 @@ export default function LoginPage() {
       await signInWithEmailAndPassword(auth, email, password);
       router.push('/home');
     } catch (error: any) {
-      setError(error.message);
+      if (error.code === 'auth/invalid-credential') {
+        setError('Invalid email or password. Please try again.');
+      } else {
+        setError(error.message);
+      }
       console.error("Error signing in with email and password: ", error);
     }
   };

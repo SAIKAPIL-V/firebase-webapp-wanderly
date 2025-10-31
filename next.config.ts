@@ -25,8 +25,14 @@ const nextConfig: NextConfig = {
       { hostname: '**.dev' },
       { hostname: 'd3e1m60cq1m76d.cloudfront.net' },
       { hostname: 'image-tc.galaxy.tf' },
-      { hostname: "cf.bstatic.com" },
-      { hostname: "cbey.yale.edu" },
+      { hostname: 'cf.bstatic.com' },
+      { hostname: 'cbey.yale.edu' },
+      { hostname: 'media-cdn.tripadvisor.com' },
+      { hostname: 'imgcld.yatra.com' },
+      { hostname: 'res.klook.com' },
+      { hostname: 'cdn.kimkim.com' },
+      { hostname: 'gos3.ibcdn.com' },
+      { hostname: 'akm-img-a-in.tosshub.com' },
     ],
   },
   devIndicators: {
@@ -37,3 +43,5 @@ const nextConfig: NextConfig = {
 };
 
 export default nextConfig;
+
+    

@@ -105,13 +105,13 @@
     {
       "id": "user-avatar-2",
       "description": "User avatar.",
-      "imageUrl": "https://images.unsplash.com/photo-1600180758890-6b94519a8ba6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjEyMjc5NjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1600180758890-6b94519a8ba6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjEyMjc5NjN8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "person portrait"
     },
     {
       "id": "user-avatar-3",
       "description": "User avatar.",
-      "imageUrl": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjEyMjc5NjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjEyMjc5NjN8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "person portrait"
     },
     {
@@ -393,13 +393,13 @@
     {
       "id": "hotel-taj-mumbai",
       "description": "The Taj Mahal Palace hotel in Mumbai.",
-      "imageUrl": "https://www.tajhotels.com/content/dam/luxury/hotels/Taj-Mahal-Palace-Mumbai/images/4x3/View-of-the-hotel-shot-from-the-Gateway-of-India-4x3.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
+      "imageUrl": "https://gos3.ibcdn.com/ce4d12dcc80011e99a7a0242ac110003.jpg",
       "imageHint": "mumbai hotel"
     },
     {
       "id": "hotel-taj-mumbai-2",
       "description": "Grand Luxury Suite at The Taj Mahal Palace.",
-      "imageUrl": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/23/94/28/05/the-taj-mahal-palace-mumbai.jpg?w=1200&h=-1&s=1",
+      "imageUrl": "https://akm-img-a-in.tosshub.com/lingo/images/story/media_bank/202312/657bdd60d1fdd-taj-mumbai-150015589-16x9.png",
       "imageHint": "luxury suite"
     },
     {
@@ -465,13 +465,13 @@
     {
       "id": "package-world-tour-1",
       "description": "The ancient wonder of Machu Picchu in Peru.",
-      "imageUrl": "https://images.unsplash.com/photo-1587595431628-9531571153a8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtYWNodSUyMHBpY2NodXxlbnwwfHx8fDE3NjM2NTM2MzN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/07/bd/d9/14.jpg",
       "imageHint": "machu picchu"
     },
     {
       "id": "package-world-tour-2",
       "description": "The Great Pyramids of Giza in Egypt.",
-      "imageUrl": "https://images.unsplash.com/photo-1572436188252-a5482f91b5c9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxneXB0JTIwcHlyYW1pZHN8ZW58MHx8fHwxNzYzNjUzNjU3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6QBMkDg40GW0-S6to61Z5xDf2WWOgwhVtow&s",
       "imageHint": "giza pyramids"
     },
     {
@@ -483,13 +483,13 @@
     {
       "id": "package-france-tour-1",
       "description": "The beautiful coastline of the French Riviera.",
-      "imageUrl": "https://images.unsplash.com/photo-1560882583-b29c2920c659?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxmcmVuY2glMjByaXZpZXJhfGVufDB8fHx8MTc2MzY1MzgwMHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://imgcld.yatra.com/ytimages/image/upload/v1444635594/France_5.jpg",
       "imageHint": "french riviera"
     },
     {
       "id": "package-france-tour-2",
       "description": "Vineyards in the Bordeaux region of France.",
-      "imageUrl": "https://images.unsplash.com/photo-1596700345093-470a1b551061b47?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxib3JkZWF1eCUyMHZpbmV5YXJkfGVufDB8fHx8MTc2MzY1MzgyOXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://res.klook.com/image/upload/q_85/c_fill,w_750/v1718112298/klyzxawxgytpixrvsgem.jpg",
       "imageHint": "bordeaux vineyards"
     },
     {
@@ -519,13 +519,13 @@
     {
       "id": "package-nz-tour-1",
       "description": "The majestic Milford Sound in New Zealand.",
-      "imageUrl": "https://images.unsplash.com/photo-1505373339962-d27c6278782f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtaWxmb3JkJTIwc291bmR8ZW58MHx8fHwxNzYzNjU0MDIwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkFerISbbnUOHMtoMgWFLtiW2SCXOak8TtCQ&s",
       "imageHint": "milford sound"
     },
     {
       "id": "package-nz-tour-2",
       "description": "A helicopter on Franz Josef Glacier.",
-      "imageUrl": "https://images.unsplash.com/photo-1558237785-3b9a0374643c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxmcmFueiUyMGpvc2VmJTIwZ2xhY2llcnxlbnwwfHx8fDE3NjM2NTQwNDR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://cdn.kimkim.com/files/a/content_articles/featured_photos/7ab22cabe809d9ead60225d26b7bebf2a079ff95/big-a15593cb61a685fe4c945a33a6d4bbca.jpg",
       "imageHint": "franz josef"
     },
     {

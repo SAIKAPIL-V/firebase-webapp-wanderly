@@ -33,7 +33,7 @@ export function Filters() {
 
   const [country, setCountry] = useState(searchParams.get('country') || 'all');
   const [types, setTypes] = useState<string[]>(searchParams.get('type')?.split(',') || []);
-  const [price, setPrice] = useState(Number(searchParams.get('price')) || 300000);
+  const [price, setPrice] = useState(Number(searchParams.get('price')) || 0);
   const [rating, setRating] = useState(Number(searchParams.get('rating')) || 0);
   const [isClient, setIsClient] = useState(false);
 
@@ -74,7 +74,7 @@ export function Filters() {
       params.delete('type');
     }
 
-    if (price < 300000) {
+    if (price > 0) {
         params.set('price', price.toString());
     } else {
         params.delete('price');
@@ -92,7 +92,7 @@ export function Filters() {
   const handleClearFilters = () => {
     setCountry('all');
     setTypes([]);
-    setPrice(300000);
+    setPrice(0);
     setRating(0);
     router.push(pathname);
   };
@@ -137,9 +137,8 @@ export function Filters() {
         <div className="space-y-4">
           <h4 className="font-semibold">Max Price</h4>
           {isClient && <Slider value={[price]} max={300000} step={1000} onValueChange={(value) => setPrice(value[0])} />}
-          <div className="flex justify-between text-sm text-muted-foreground">
-            <span>{formatPrice(0)}</span>
-            <span>{formatPrice(price)}+</span>
+          <div className="text-sm text-muted-foreground">
+            {price > 0 ? `Up to ${formatPrice(price)}` : 'Select a price'}
           </div>
         </div>
         <Separator />

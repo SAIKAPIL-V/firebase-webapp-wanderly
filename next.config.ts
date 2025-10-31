@@ -15,6 +15,7 @@ const nextConfig: NextConfig = {
       { hostname: 'images.unsplash.com' },
       { hostname: 'picsum.photos' },
       { hostname: 'img.freepik.com' },
+      { hostname: 'pix10.agoda.net' },
       { hostname: '**.com' },
       { hostname: '**.in' },
       { hostname: '**.org' },

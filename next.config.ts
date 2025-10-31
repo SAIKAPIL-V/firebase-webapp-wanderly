@@ -24,7 +24,9 @@ const nextConfig: NextConfig = {
       { hostname: '**.uk' },
       { hostname: '**.dev' },
       { hostname: 'd3e1m60cq1m76d.cloudfront.net' },
-      { hostname: 'image-tc.galaxy.tf' }
+      { hostname: 'image-tc.galaxy.tf' },
+      { hostname: "cf.bstatic.com" },
+      { hostname: "cbey.yale.edu" },
     ],
   },
   devIndicators: {

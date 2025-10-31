@@ -206,12 +206,6 @@
     },
     {
       "id": "hotel-oberoi-agra-2",
-      "description": "Hotel pool area with a view.",
-      "imageUrl": "https://www.oberoihotels.com/-/media/oberoi-hotels/website-images/the-oberoi-amarvilas-agra/pool-and-spa/new-pool/pool-night-view-1-3000x1600.jpg",
-      "imageHint": "hotel pool"
-    },
-    {
-      "id": "hotel-oberoi-agra-3",
       "description": "A suite with a view of the Taj Mahal.",
       "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTw7omCVNpVzit-NgDCjVHPQJrl30u62JMChA&s",
       "imageHint": "hotel suite"
@@ -229,12 +223,6 @@
       "imageHint": "hotel garden"
     },
     {
-      "id": "hotel-ritz-kyoto-3",
-      "description": "The tranquil spa at The Ritz-Carlton, Kyoto.",
-      "imageUrl": "https://www.discoverkyoto.com/wp-content/uploads/2023/04/ritz-carlton-kyoto-the-ritz-carlton-spa-pool-2000x1250-1.jpg",
-      "imageHint": "hotel spa"
-    },
-    {
       "id": "hotel-four-seasons-paris",
       "description": "Luxurious suite at Four Seasons George V.",
       "imageUrl": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/294102199.jpg?k=c6c79806fa7ba4510c8c8a886cd0597cde2fdfe954fa4198dfb32a078470bb09&o=&hp=1",
@@ -245,12 +233,6 @@
       "description": "The grand entrance of the hotel.",
       "imageUrl": "https://media-cdn.tripadvisor.com/media/photo-s/01/c6/c1/7f/front-entrance.jpg",
       "imageHint": "hotel entrance"
-    },
-    {
-      "id": "hotel-four-seasons-paris-3",
-      "description": "Elegant dining room in the hotel.",
-      "imageUrl": "https://www.fourseasons.com/alt/img-opt/~70.1530.0,0000-0,0000-1600,0000-900,0000/publish/content/dam/fourseasons/images/web/PAR/PAR_1799_original.jpg",
-      "imageHint": "fine dining"
     },
     {
       "id": "hotel-russie-rome",
@@ -265,12 +247,6 @@
       "imageHint": "hotel suite"
     },
     {
-      "id": "hotel-russie-rome-3",
-      "description": "The serene spa at Hotel de Russie.",
-      "imageUrl": "https://www.roccofortehotels.com/media/27263/de-russie-spa-hydropool.jpg",
-      "imageHint": "hotel spa"
-    },
-    {
       "id": "hotel-bellagio-vegas",
       "description": "The iconic Fountains of Bellagio.",
       "imageUrl": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0a/5d/59/60/bellagio-hero-2016.jpg?w=900&h=500&s=1",
@@ -278,12 +254,6 @@
     },
     {
       "id": "hotel-bellagio-vegas-2",
-      "description": "The Bellagio Conservatory & Botanical Garden.",
-      "imageUrl": "https://media.cntraveler.com/photos/5a78c18753e1a81232824367/16:9/w_2560%2Cc_limit/Bellagio-Conservatory-Botanical-Garden__2018_The-Atrium-at-the-Bellagio-2.jpg",
-      "imageHint": "botanical garden"
-    },
-    {
-      "id": "hotel-bellagio-vegas-3",
       "description": "A guest room overlooking the Las Vegas strip.",
       "imageUrl": "https://lh3.googleusercontent.com/proxy/Dgj5jKtflBz5-QavZgHEf7XDAq4-VOpCHGJCj0AOkEZKbdCbb433OlAsFrail5myIb5p1ff3cb3_UEf__lnGspJgNt30zOVTiVjUzGm6uE0NbL8MArQnBxvtwVqrLDlGjCIRT8ZTqS1KCAwUMW9IEFblDCEHSA=s1360-w1360-h1020-rw",
       "imageHint": "city view"
@@ -301,12 +271,6 @@
       "imageHint": "infinity pool"
     },
     {
-      "id": "hotel-four-seasons-serengeti-3",
-      "description": "A luxurious guest room with a private balcony.",
-      "imageUrl": "https://www.fourseasons.com/alt/img-opt/~70.1530.0,0000-0,0000-3000,0000-1687,0000/publish/content/dam/fourseasons/images/web/SSB/SSB_050_original.jpg",
-      "imageHint": "safari room"
-    },
-    {
       "id": "hotel-plaza-nyc",
       "description": "The Plaza Hotel in New York City.",
       "imageUrl": "https://pix10.agoda.net/hotelImages/450/45092/45092_15121701030038563774.jpg?ca=6&ce=1&s=414x232",
@@ -317,12 +281,6 @@
       "description": "The opulent lobby of The Plaza.",
       "imageUrl": "https://m.ahstatic.com/is/image/accorhotels/aja_p_6011-61:8by10?fmt=jpg&op_usm=1.75,0.3,2,0&resMode=sharp2&iccEmbed=true&icc=sRGB&dpr=on,1.5&wid=335&hei=418&qlt=80",
       "imageHint": "luxury lobby"
-    },
-    {
-      "id": "hotel-plaza-nyc-3",
-      "description": "A luxurious suite in The Plaza.",
-      "imageUrl": "https://www.theplazany.com/wp-content/uploads/2021/04/the-plaza-legacy-suite-e-2000x1333.jpg",
-      "imageHint": "luxury suite"
     },
     {
       "id": "hotel-savoy-london",
@@ -337,12 +295,6 @@
       "imageHint": "classic bar"
     },
     {
-      "id": "hotel-savoy-london-3",
-      "description": "A suite overlooking the River Thames.",
-      "imageUrl": "https://www.thesavoylondon.com/wp-content/uploads/2022/02/savoy-personality-suite-bowie-bedroom-2000x1333.jpg",
-      "imageHint": "river view"
-    },
-    {
       "id": "hotel-park-hyatt-sydney",
       "description": "Park Hyatt Sydney with Opera House view.",
       "imageUrl": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/29/e4/3c/aa/exterior.jpg?w=900&h=500&s=1",
@@ -355,15 +307,9 @@
       "imageHint": "rooftop pool"
     },
     {
-      "id": "hotel-park-hyatt-sydney-3",
-      "description": "A modern suite with harbour views.",
-      "imageUrl": "https://assets.hyatt.com/content/dam/hyatt/hyattdam/images/2023/11/27/1545/SYDPH-P0612-Opera-Deluxe-Room.jpg/SYDPH-P0612-Opera-Deluxe-Room.16x9.jpg",
-      "imageHint": "harbour view"
-    },
-    {
       "id": "hotel-burj-al-arab-dubai",
       "description": "The iconic Burj Al Arab in Dubai.",
-      "imageUrl": "https://www.visitdubai.com/-/media/gathercontent/poi/b/burj-al-arab/fallback-image/burj-al-arab-1-dtcm.jpg",
+      "imageUrl": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/675859513.jpg?k=cbb19bcc2fd1ab8b431d538e96cd0372c4738a46c69d9204d60649dcac98d843&o=",
       "imageHint": "dubai hotel"
     },
     {
@@ -371,12 +317,6 @@
       "description": "The lavish interior atrium.",
       "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBA1B_xokf9-k_foF9FPq24aaMIKGSxBKAaw&s",
       "imageHint": "atrium interior"
-    },
-    {
-      "id": "hotel-burj-al-arab-dubai-3",
-      "description": "An opulent, two-story suite.",
-      "imageUrl": "https://www.jumeirah.com/-/mediablock/jumeirah/hotels/dubai/burj-al-arab/rooms-and-suites/deluxe-marina-suite/burj-al-arab-deluxe-marina-suite-bedroom-1.jpg",
-      "imageHint": "luxury suite"
     },
     {
       "id": "hotel-gritti-venice",
@@ -391,100 +331,64 @@
       "imageHint": "venetian decor"
     },
     {
-      "id": "hotel-gritti-venice-3",
-      "description": "Dining on the canal-front terrace.",
-      "imageUrl": "https://cache.marriott.com/content/dam/marriott-hotels/vcegl/vcegl-club-del-doge-0005-hor-clsc.jpg?output-quality=70&interpolation=inter-soft&downsize=2560px:*",
-      "imageHint": "canal dining"
-    },
-    {
       "id": "hotel-katikies-santorini",
       "description": "Katikies Hotel in Oia, Santorini.",
-      "imageUrl": "https://www.katikies.com/wp-content/uploads/2018/01/katikies-hotel-oia-santorini-senior-suite-outdoor-jacuzzi.jpg",
+      "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRd1V3F0xKWOQG4hRkB-rTXXZE3RGaLoC-8og&s",
       "imageHint": "santorini hotel"
     },
     {
       "id": "hotel-katikies-santorini-2",
       "description": "An infinity pool overlooking the caldera.",
-      "imageUrl": "https://www.katikies.com/wp-content/uploads/2018/01/katikies-hotel-oia-santorini-master-suite-private-pool.jpg",
+      "imageUrl": "https://www.katikies.com/media/8d8dfbdf54fdb00/01_13_katikies-hotel-mykonos-pool.jpg?center=0.50244112018122877,0.59333333333333338&mode=crop&width=490&height=653&rnd=132594158231630000",
       "imageHint": "caldera view"
-    },
-    {
-      "id": "hotel-katikies-santorini-3",
-      "description": "A minimalist cave-style room.",
-      "imageUrl": "https://www.katikies.com/wp-content/uploads/2018/01/katikies-hotel-oia-santorini-honeymoon-suite-bedroom.jpg",
-      "imageHint": "cave room"
     },
     {
       "id": "hotel-copacabana-rio",
       "description": "The Copacabana Palace in Rio de Janeiro.",
-      "imageUrl": "https://media.belmond.com/filter/l/1600/400/var/dam/39d/a8b/39da8bd539f428c0356c321d4df71822.jpg",
+      "imageUrl": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/662715879.jpg?k=d8680285d503f02dc0facfc7fe3683ad6cec036ba0878ccac007bf2854f50ba2&o=",
       "imageHint": "rio hotel"
     },
     {
       "id": "hotel-copacabana-rio-2",
       "description": "The iconic swimming pool.",
-      "imageUrl": "https://media.belmond.com/filter/l/1600/400/var/dam/d12/a5c/d12a5c1064d852a41d9e29f8f4a350a4.jpg",
+      "imageUrl": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/662715879.jpg?k=d8680285d503f02dc0facfc7fe3683ad6cec036ba0878ccac007bf2854f50ba2&o=",
       "imageHint": "hotel pool"
-    },
-    {
-      "id": "hotel-copacabana-rio-3",
-      "description": "A room with a view of Copacabana Beach.",
-      "imageUrl": "https://media.belmond.com/filter/l/1600/400/var/dam/592/5aa/5925aadd565b9550b7194f41062f83d0.jpg",
-      "imageHint": "beach view"
     },
     {
       "id": "hotel-marriott-mena-cairo",
       "description": "Marriott Mena House with pyramid views.",
-      "imageUrl": "https://cache.marriott.com/content/dam/marriott-hotels/caimn/caimn-exterior-0048-hor-clsc.jpg",
+      "imageUrl": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/11/ff/01/29/marriott-mena-house-cairo.jpg?w=900&h=500&s=1",
       "imageHint": "pyramid view"
     },
     {
       "id": "hotel-marriott-mena-cairo-2",
       "description": "A guest room with a balcony facing the pyramids.",
-      "imageUrl": "https://cache.marriott.com/content/dam/marriott-hotels/caimn/caimn-premier-0026-hor-clsc.jpg",
+      "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnSAtKCwezBuLVSjzLl7uP_ywI649N5e39rg&s",
       "imageHint": "pyramid room"
-    },
-    {
-      "id": "hotel-marriott-mena-cairo-3",
-      "description": "The hotel's lush gardens and pool.",
-      "imageUrl": "https://cache.marriott.com/content/dam/marriott-hotels/caimn/caimn-pool-0014-hor-clsc.jpg",
-      "imageHint": "hotel garden"
     },
     {
       "id": "hotel-marina-bay-sands-sg",
       "description": "Marina Bay Sands hotel in Singapore.",
-      "imageUrl": "https://www.marinabaysands.com/content/dam/singapore/marinabaysands/master/main/home/sg-visitors-guide/a-defining-feature-of-the-singapore-skyline-l.jpg",
+      "imageUrl": "https://cbey.yale.edu/sites/default/files/styles/page_image/public/media/image/casestudy/Marina-Bay-Sands-at-dusk-1014px.gif.webp?itok=wwJ_OAi0",
       "imageHint": "singapore skyline"
     },
     {
       "id": "hotel-marina-bay-sands-sg-2",
       "description": "The famous rooftop infinity pool.",
-      "imageUrl": "https://www.marinabaysands.com/content/dam/singapore/marinabaysands/master/main/home/most-instagrammable-spots-at-marina-bay-sands/infinity-pool-2-l.jpg",
+      "imageUrl": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2e/0a/92/56/sands-skypark.jpg?w=900&h=500&s=1",
       "imageHint": "rooftop pool"
-    },
-    {
-      "id": "hotel-marina-bay-sands-sg-3",
-      "description": "A view of the Gardens by the Bay from a hotel room.",
-      "imageUrl": "https://www.marinabaysands.com/content/dam/singapore/marinabaysands/master/main/home/sg-visitors-guide/gardens-by-the-bay-l.jpg",
-      "imageHint": "garden view"
     },
     {
       "id": "hotel-upper-house-hk",
       "description": "The Upper House hotel in Hong Kong.",
-      "imageUrl": "https://www.thesuitelife.com.hk/wp-content/uploads/2018/10/The-Upper-House-Studio-70-Island-View-Room.jpg",
+      "imageUrl": "https://media.cntraveller.com/photos/611bf5e33e186825295c3306/16:9/w_2992,h_1683,c_limit/upper-house-nov18-press.jpg",
       "imageHint": "hong kong"
     },
     {
       "id": "hotel-upper-house-hk-2",
       "description": "A room with panoramic city views.",
-      "imageUrl": "https://www.thesuitelife.com.hk/wp-content/uploads/2018/10/The-Upper-House-Upper-Suite-Living-Room.jpg",
+      "imageUrl": "https://media.cntraveller.com/photos/611bf5e33e186825295c3306/16:9/w_2992,h_1683,c_limit/upper-house-nov18-press.jpg",
       "imageHint": "city view"
-    },
-    {
-      "id": "hotel-upper-house-hk-3",
-      "description": "The Sky Lounge at the hotel.",
-      "imageUrl": "https://cdn.tatlerasia.com/tatlerasia/i/2021/09/03165203-the-upper-house-sky-lounge_cover_1500x1000.jpg",
-      "imageHint": "sky lounge"
     },
     {
       "id": "hotel-taj-mumbai",
@@ -499,99 +403,63 @@
       "imageHint": "luxury suite"
     },
     {
-      "id": "hotel-taj-mumbai-3",
-      "description": "The poolside at The Taj Mahal Palace, Mumbai.",
-      "imageUrl": "https://www.tajhotels.com/content/dam/luxury/hotels/Taj-Mahal-Palace-Mumbai/images/4x3/The-Poolside-4x3.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
-      "imageHint": "hotel poolside"
-    },
-    {
       "id": "hotel-taj-udaipur",
       "description": "Taj Lake Palace in Udaipur.",
-      "imageUrl": "https://www.tajhotels.com/content/dam/luxury/hotels/Taj-Lake-Palace-Udaipur/images/images2/Facade-4x3.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
+      "imageUrl": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/713031969.jpg?k=35bce585ebe5cff87dca1db2ec83ad536e258322179ecb3311551734bde042f3&o=",
       "imageHint": "lake palace"
     },
     {
       "id": "hotel-taj-udaipur-2",
       "description": "Courtyard of the Taj Lake Palace.",
-      "imageUrl": "https://media-cdn.tripadvisor.com/media/photo-s/0e/dc/7f/f7/taj-lake-palace.jpg",
+      "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOVDJCmOQtQyUR7jjCKhCED1b1ZvO8tjczzg&s",
       "imageHint": "palace courtyard"
-    },
-    {
-      "id": "hotel-taj-udaipur-3",
-      "description": "Luxury suite at Taj Lake Palace.",
-      "imageUrl": "https://www.tajhotels.com/content/dam/luxury/hotels/Taj-Lake-Palace-Udaipur/images/new-images/Grand-Royal-Suite-Bedroom-master.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
-      "imageHint": "royal suite"
     },
     {
       "id": "hotel-taj-jaipur",
       "description": "Rambagh Palace in Jaipur.",
-      "imageUrl": "https://www.tajhotels.com/content/dam/luxury/rambagh-palace/Rambagh-Facade-New.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
+      "imageUrl": "https://weddingphotographybysf.com/wp-content/uploads/2024/12/Ram-bagh-wedding.jpg",
       "imageHint": "jaipur palace"
     },
     {
       "id": "hotel-taj-jaipur-2",
       "description": "The poolside of Rambagh Palace.",
-      "imageUrl": "https://assets.cntraveller.in/photos/60ba03810f3a53624c938831/16:9/w_2560%2Cc_limit/Rambagh-Palace-outdoor-pool-min.jpg",
+      "imageUrl": "https://www.wildernesstravel.com/wp-content/uploads/2024/02/10-taj-rambagh-palace-exterior-sunset.jpg",
       "imageHint": "palace pool"
-    },
-    {
-      "id": "hotel-taj-jaipur-3",
-      "description": "A royal suite at Rambagh Palace.",
-      "imageUrl": "https://www.tajhotels.com/content/dam/luxury/hotels/Rambagh-Palace-Jaipur/images/rooms-and-suites/Historical-Suite-Bedroom-1.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
-      "imageHint": "royal suite"
     },
     {
       "id": "hotel-itc-chola",
       "description": "The grand exterior of ITC Grand Chola.",
-      "imageUrl": "https://www.itchotels.com/content/dam/itchotels/in/umbrella/itc/hotels/itcgrandchola-chennai/images/overview/head-in-the-clouds-desktop.png",
+      "imageUrl": "https://www.itchotels.com/content/dam/itchotels/in/umbrella/itc/hotels/itcgrandchola-chennai/images/overview/headmast-desktop/exterior-dusk.png",
       "imageHint": "grand hotel"
     },
     {
       "id": "hotel-itc-chola-2",
       "description": "One of the pools at ITC Grand Chola.",
-      "imageUrl": "https://www.itchotels.com/content/dam/itchotels/in/umbrella/itc/hotels/itcgrandchola-chennai/images/overview/plunge-into-the-pool-with-a-view-mobile.png",
+      "imageUrl": "https://www.itchotels.com/content/dam/itchotels/in/umbrella/itc/hotels/itcgrandchola-chennai/images/overview/headmast-desktop/pool-long-dusk.png",
       "imageHint": "hotel pool"
-    },
-    {
-      "id": "hotel-itc-chola-3",
-      "description": "A luxurious Chola Suite bedroom.",
-      "imageUrl": "https://www.itchotels.com/content/dam/itchotels/in/umbrella/itc/hotels/itcgrandchola-chennai/images/rooms-and-suites/suites/chola-suite/chola-suite-bedroom.png",
-      "imageHint": "luxury suite"
     },
     {
       "id": "hotel-lalitha-mahal",
       "description": "The majestic Lalitha Mahal Palace Hotel in Mysore.",
-      "imageUrl": "https://www.incredibleservices.in/images/Lalitha-Mahal-Palace.jpeg",
+      "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjkscIR3t9Mn71tujdB8bP1Si2BQYppCaxLg&s",
       "imageHint": "palace hotel"
     },
     {
       "id": "hotel-lalitha-mahal-2",
       "description": "An architectural marvel, Lalitha Mahal Palace.",
-      "imageUrl": "https://img.veenaworld.com/wp-content/uploads/2023/10/Lalitha-Mahal-Palace-Mysore-An-Architectural-Marvel.jpg",
+      "imageUrl": "https://cdn.junglelodges.com/uploads/2022/11/1-11_935x518_acf_cropped.jpg",
       "imageHint": "royal palace"
-    },
-    {
-      "id": "hotel-lalitha-mahal-3",
-      "description": "The grand interior of Lalitha Mahal.",
-      "imageUrl": "https://www.karnatakatourism.org/wp-content/uploads/2020/06/Lalitha-Mahal-Palace-Hotel.jpg",
-      "imageHint": "palace interior"
     },
     {
       "id": "hotel-novotel-goa",
       "description": "The vibrant poolside at Novotel Goa Candolim.",
-      "imageUrl": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/528343801.jpg?k=b4e339b67425e4c4149023023eabd31f50689b036573c50f8369324e93c12658&o=&hp=1",
+      "imageUrl": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/765787283.jpg?k=73e09903190fa6c9de1f1f70e92276feba9c92b200d13012d806a0d7d6dcad47&o=",
       "imageHint": "resort pool"
     },
     {
       "id": "hotel-novotel-goa-2",
-      "description": "A modern and stylish guest room.",
-      "imageUrl": "https://www.ahstatic.com/photos/8863_ro_00_p_1024x768.jpg",
-      "imageHint": "hotel room"
-    },
-    {
-      "id": "hotel-novotel-goa-3",
       "description": "The exterior of Novotel Goa Candolim.",
-      "imageUrl": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/528343997.jpg?k=3f4e156402281a8a25c117d3d25816c703a55b4122d2f2d96c1410aad1b28906&o=&hp=1",
+      "imageUrl": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0a/97/e8/5a/novotel-facade.jpg?w=900&h=500&s=1",
       "imageHint": "hotel exterior"
     },
     {
@@ -621,7 +489,7 @@
     {
       "id": "package-france-tour-2",
       "description": "Vineyards in the Bordeaux region of France.",
-      "imageUrl": "https://images.unsplash.com/photo-1596700345093-470a1a3a4c54?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxib3JkZWF1eCUyMHZpbmV5YXJkfGVufDB8fHx8MTc2MzY1MzgyOXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1596700345093-470a1b551061b47?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxib3JkZWF1eCUyMHZpbmV5YXJkfGVufDB8fHx8MTc2MzY1MzgyOXww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "bordeaux vineyards"
     },
     {

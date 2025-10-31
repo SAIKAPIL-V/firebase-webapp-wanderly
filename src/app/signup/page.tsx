@@ -55,7 +55,11 @@ export default function SignupPage() {
       }
       router.push('/dashboard');
     } catch (error: any) {
-      setError(error.message);
+      if (error.code === 'auth/weak-password') {
+        setError('Password should be at least 6 characters.');
+      } else {
+        setError(error.message);
+      }
       console.error("Error signing up with email and password: ", error);
     }
   };

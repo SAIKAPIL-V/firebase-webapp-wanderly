@@ -22,13 +22,13 @@ import type { Review } from '@/lib/types';
 import { BookingWidget } from './booking-widget';
 
 
-function Rating({ rating, count }: { rating: number; count: number }) {
+function Rating({ rating, count, uniqueKey }: { rating: number; count: number, uniqueKey?: string }) {
   return (
     <div className="flex items-center gap-2">
       <div className="flex items-center">
         {[...Array(5)].map((_, i) => (
           <Star
-            key={i}
+            key={`${uniqueKey}-${i}`}
             className={`w-5 h-5 ${
               i < Math.floor(rating)
                 ? 'text-amber-400 fill-amber-400'
@@ -55,7 +55,7 @@ function ReviewCard({ review }: { review: Review }) {
         <div>
           <p className="font-semibold">{review.userName}</p>
           <div className="flex items-center gap-1 text-sm text-muted-foreground">
-             <Rating rating={review.rating} count={0} />
+             <Rating rating={review.rating} count={0} uniqueKey={`review-${review.id}`} />
           </div>
         </div>
         <p className="ml-auto text-sm text-muted-foreground">{review.createdAt}</p>
@@ -83,7 +83,7 @@ export default function ListingDetailPage({ params }: { params: { id: string } }
                 <MapPin className="w-4 h-4" />
                 <span>{listing.location}</span>
             </div>
-            <Rating rating={listing.rating} count={listing.reviewsCount} />
+            <Rating rating={listing.rating} count={listing.reviewsCount} uniqueKey={`listing-${listing.id}`} />
         </div>
       </div>
       

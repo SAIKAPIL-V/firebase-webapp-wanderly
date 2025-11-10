@@ -15,7 +15,7 @@ import { WanderlyIcon } from '@/components/icons';
 import { useAuth } from '@/firebase';
 import { useRouter } from 'next/navigation';
 import { useState, useEffect } from 'react';
-import { signInWithEmailAndPassword } from 'firebase/auth';
+import { signInWithEmailAndPassword, fetchSignInMethodsForEmail } from 'firebase/auth';
 import { useUser } from '@/firebase';
 
 export default function LoginPage() {
@@ -35,16 +35,30 @@ export default function LoginPage() {
   const handleEmailLogin = async (e: React.FormEvent) => {
     e.preventDefault();
     setError(null);
+    
+    if (!auth) {
+        setError("Authentication service is not available.");
+        return;
+    }
+
     try {
+      // Check if the email exists first
+      const methods = await fetchSignInMethodsForEmail(auth, email);
+      if (methods.length === 0) {
+        setError('No account found with this email. Please sign up.');
+        return;
+      }
+
+      // If email exists, try to sign in
       await signInWithEmailAndPassword(auth, email, password);
       router.push('/home');
     } catch (error: any) {
-      if (error.code === 'auth/invalid-credential') {
-        setError('Invalid email or password. Please try again.');
+      if (error.code === 'auth/invalid-credential' || error.code === 'auth/wrong-password') {
+        setError('Invalid password. Please try again.');
       } else {
-        setError(error.message);
+        setError('An unexpected error occurred. Please try again.');
+        console.error("Error signing in with email and password: ", error);
       }
-      console.error("Error signing in with email and password: ", error);
     }
   };
 
